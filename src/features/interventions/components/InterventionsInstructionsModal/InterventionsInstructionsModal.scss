@@ -1,0 +1,46 @@
+.interventions-instructions-modal {
+    ion-content {
+        --padding-start: 24px;
+        --padding-end: 24px;
+        --background: var(--background-tertiary);
+
+        .header {
+            padding-top: 24px;
+
+            h1 {
+                margin-top: 14px;
+                margin-bottom: 30px;
+                text-align: center;
+            }
+
+            .close-btn {
+                position: absolute;
+                right: 24px;
+                top: 24px;
+                width: 14px;
+                height: 14px;
+                z-index: 20;
+            }
+
+            .intervention-icon {
+                margin: 0 auto 14px;
+            }
+        }
+
+        p {
+            margin-top: 16px;
+        }
+
+        .related-biomarkers {
+            margin-top: 40px;
+
+            h2 {
+                margin-bottom: 20px;
+            }
+
+            button {
+                margin-bottom: 20px;
+            }
+        }
+    }
+}

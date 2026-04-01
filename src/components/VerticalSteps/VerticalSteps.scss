@@ -1,0 +1,58 @@
+.vertical-steps-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+
+    .step-container {
+        display: flex;
+        position: relative;
+        padding-bottom: 30px;
+
+        .circle {
+            min-width: 32px;
+            width: 32px;
+            height: 32px;
+            background-color: var(--background-secondary);
+            color: white;
+            border-radius: 50%;
+            display: block;
+            font-size: 14px;
+            line-height: 32px;
+            text-align: center;
+            z-index: 1;
+            font-family: Montserrat-SemiBold;
+        }
+
+        .line {
+            position: absolute;
+            left: 15px;
+            top: 24px;
+            width: 2px;
+            height: calc(100% - 24px);
+            background-color:  var(--background-secondary);
+            z-index: 0;
+        }
+
+        .text {
+            margin-left: 20px;
+            color: white;
+            font-size: 14px;
+            line-height: 1.5;
+            font-family: Montserrat-Medium;
+
+            strong {
+                font-weight: 400;
+                font-family: Montserrat-ExtraBold;
+            }
+        }
+
+        &:last-child {
+            .line {
+                display: none;
+            }
+        }
+    }
+
+
+}

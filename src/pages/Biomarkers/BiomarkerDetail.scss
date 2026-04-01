@@ -1,0 +1,113 @@
+.biomarker-detail-page {
+    padding-bottom: 50px;
+    
+    ion-header {
+        .info-icon {
+            font-size: 26px;
+            color: #ffffff;
+        }
+        ion-buttons[slot="end"] {
+            gap: 14px;
+        }
+    }
+    .biomarker-state-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .star-icon {
+        color: var(--orange);
+        font-size: 20px;
+    }
+    .biomarker-state {
+        display: block;
+        margin-top: 30px;
+        background: var(--background-secondary);
+        padding: 20px;
+        border-radius: 10px;
+
+        .paragraph {
+            text-align: left;
+            color: var(--text-secondary);
+            .value {
+                color: var(--text-primary);
+                margin-left: 8px;
+            }
+
+            &.primary {
+                color: var(--text-primary);
+            }
+        }
+
+        .header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            h2 {
+                font-family: Montserrat-Bold;
+                font-size: 16px;
+                color: #ffffff;
+                letter-spacing: 0;
+                line-height: 24px;
+                margin: 0;
+            }
+        }
+        .biomarker-state-label {
+            font-family: Montserrat-SemiBold;
+            font-size: 14px;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            line-height: 24px;
+            padding: 7px 14px;
+            border-radius: 8px;
+
+            &.good {
+                background: var(--green);
+            }
+            &.bad {
+                background: var(--red);
+            }
+            &.warning {
+                background: var(--orange);
+            }
+        }
+    }
+
+    .biomarker-records {
+        margin-top: 50px;
+        margin-bottom: 50px;
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 20px;
+        }
+        .headline-3 {
+            margin-bottom: 0px;
+        }
+
+        .item-options-ios.item-options-end {
+            border-width: 0;
+        }
+
+        ion-item-sliding {
+            margin-bottom: 20px;
+        }
+
+        ion-item-options {
+            .button-native {
+                padding-inline: 0;
+            }
+
+            ion-icon {
+                margin-right: 0;
+                font-size: 24px;
+            }
+        }
+
+
+    }
+}

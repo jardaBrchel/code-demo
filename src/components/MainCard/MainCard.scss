@@ -1,0 +1,16 @@
+@import "../../theme/partials/card";
+
+.main-card.green::before {
+    background: rgba(93, 216, 143, 0.75);
+}
+
+.main-card.orange::before {
+    background: rgba(255, 166, 47, 0.25);
+}
+
+.main-card.orange {
+    border-radius: 10px;
+    border: 1px solid rgba(255, 166, 47, 0.5);
+    background-color: rgba(255, 166, 47, 0.05);
+}
+

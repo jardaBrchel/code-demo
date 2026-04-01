@@ -1,0 +1,96 @@
+.purchase-premium-page {
+    .headline-1 {
+        margin-top: 80px;
+        margin-bottom: 20px;
+
+        &.main-headline {
+            margin-top: 0;
+            margin-bottom: 40px;
+        }
+    }
+
+
+
+    .rating-box {
+        background: var(--background-secondary);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+
+        .rating-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .stars {
+                letter-spacing: 5px;
+            }
+
+            .name {
+                font-family: Montserrat-SemiBold;
+                font-size: 14px;
+                color: #FFFFFF;
+                letter-spacing: 0;
+                text-align: right;
+                line-height: 20px;
+            }
+        }
+
+        .paragraph {
+            margin: 16px 0 4px 0;
+        }
+    }
+
+    ion-accordion {
+        background: transparent;
+        --background: transparent;
+        --ion-item-background: transparent;
+
+        div[slot='content'] {
+            padding: 14px 0 30px;
+            color: var(--text-secondary);
+            font-size: 16px;
+            line-height: 24px;
+        }
+        ion-item[slot='header'] {
+            --border-color: #1A1D25;
+
+            ion-label {
+                font-family: Montserrat-SemiBold;
+                font-size: 16px;
+                color: #FFFFFF;
+                letter-spacing: 0;
+                line-height: 24px;
+                margin: 16px 10px 16px 0;
+            }
+
+
+            &::part(native) {
+                padding: 0;
+            }
+        }
+    }
+
+    .purchase-btn {
+        margin-bottom: 20px !important;
+    }
+
+    .legal {
+        margin-bottom: 60px;
+
+        .paragraph {
+            text-align: center;
+            font-size: 13px;
+        }
+    }
+
+    .restore {
+        text-align: center;
+        color: var(--text-secondary);
+
+        span {
+            text-decoration: underline;
+            color: #FFFFFF;
+        }
+    }
+}

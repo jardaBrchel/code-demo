@@ -1,0 +1,29 @@
+.white-plus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    background: var(--text-primary);
+    position: relative;
+}
+
+.white-plus__vertical,
+.white-plus__horizontal {
+    position: absolute;
+    background: var(--card-background);
+    border-radius: 1px;
+}
+
+.white-plus__vertical {
+    width: 2px;
+    height: 10px;
+}
+
+.white-plus__horizontal {
+    width: 10px;
+    height: 2px;
+}

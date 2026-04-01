@@ -1,0 +1,21 @@
+.section-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+    padding: 24px;
+
+    p {
+        color: var(--text-secondary);
+        font-family: Montserrat-Regular, sans-serif;
+        margin: 0;
+        text-align: center;
+    }
+
+    // Variation for card-like styling (like BloodStatus)
+    &.card-style {
+        background-color: var(--background-secondary);
+        border-radius: 12px;
+        padding: 16px;
+    }
+}

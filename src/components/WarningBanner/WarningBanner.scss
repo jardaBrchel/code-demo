@@ -1,0 +1,29 @@
+.warning-banner {
+    border-radius: 16px;
+    background-color: rgba(251, 171, 77, 0.2);
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .warning-icon {
+        color: var(--orange);
+        font-size: 24px;
+        margin-right: 12px;
+        flex-shrink: 0;
+    }
+
+    .warning-message {
+        font-size: 13px;
+        line-height: 17px;
+        font-family: Montserrat-SemiBold;
+        &.small {
+            font-size: 12px;
+            line-height: 16px;
+        }
+        &.large {
+            font-size: 14px;
+            line-height: 18px;
+        }
+    }
+}

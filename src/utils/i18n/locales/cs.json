@@ -1,0 +1,972 @@
+{
+    "general": {
+        "cancel": "Zrušit",
+        "delete": "Smazat",
+        "done": "Hotovo",
+        "years": "let",
+        "close": "Zavřít",
+        "ok": "Ok",
+        "addedAt": "Přidáno",
+        "unit": "Jednotka",
+        "save": "Uložit",
+        "next": "Další",
+        "lbs": "lb",
+        "kg": "kg",
+        "cm": "cm",
+        "ft": "stop",
+        "in": "palce",
+        "age": "Věk",
+        "feet": "Stopy",
+        "inches": "Palce",
+        "requiredField": "Toto pole je povinné",
+        "value": "Hodnota",
+        "everyDay": "Každý den",
+        "weekdaysShort": {
+            "su": "Ne",
+            "mo": "Po",
+            "tu": "Út",
+            "we": "St",
+            "th": "Čt",
+            "fr": "Pá",
+            "sa": "So"
+        },
+        "congratulations": "Gratuluji!",
+        "error": "Chyba",
+        "we-are-sorry": "Omlouváme se",
+        "unlock": "Odemknout",
+        "add": "Přidat",
+        "loading": "Načítám",
+        "termsOfUse": "Podmínky použití",
+        "privacyPolicy": "Ochrana soukromí",
+        "and": "a",
+        "operators": {
+            "lessThan": "Menší než (<)",
+            "moreThan": "Větší než (>)",
+            "equals": "Rovná se (=)"
+        },
+        "password": "Heslo",
+        "sending": "Odesílám",
+        "sent": "Odesláno",
+        "minLengthError": "Minimální délka je {{min}} znaků",
+        "skip": "Přeskočit",
+        "seconds": "sekund",
+        "minError": "Minimální hodnota je {{min}}",
+        "maxError": "Maximální hodnota je {{max}}",
+        "invalidEmail": "Zadejte platnou e-mailovou adresu",
+        "submit": "Odeslat",
+        "valueOperator": "Omezení",
+        "record": "Záznam",
+        "upload": "Nahrát",
+        "plurals": {
+            "hours_zero": "hodin",
+            "hours_one": "hodina",
+            "hours_few": "hodiny",
+            "hours_many": "hodin",
+            "hours_other": "hodin",
+            "days_zero": "dnů",
+            "days_one": "den",
+            "days_few": "dny",
+            "days_many": "dnů",
+            "days_other": "dnů",
+            "weeks_zero": "týdnů",
+            "weeks_one": "týden",
+            "weeks_few": "týdny",
+            "weeks_many": "týdnů",
+            "weeks_other": "týdnů",
+            "months_zero": "měsíců",
+            "months_one": "měsíc",
+            "months_few": "měsíce",
+            "months_many": "měsíců",
+            "months_other": "měsíců",
+            "years_zero": "let",
+            "years_one": "rok",
+            "years_few": "roky",
+            "years_many": "let",
+            "years_other": "let"
+        },
+        "perDAY": "za den",
+        "perWEEK": "za týden",
+        "perMONTH": "za měsíc",
+        "perYEAR": "za rok",
+        "yes": "Ano",
+        "no": "Ne",
+        "start": "Start",
+        "settings": "Nastavení",
+        "thisDay": "Dnes",
+        "thisWeek": "Tento týden",
+        "thisMonth": "Tento měsíc",
+        "thisYear": "Tento rok",
+        "day": "Den",
+        "date": "Datum",
+        "time": "Čas",
+        "appleHealth": "Apple Health",
+        "healthConnect": "Health Connect"
+    },
+    "tabs": {
+        "home": "Domů",
+        "trends": "Trendy",
+        "rankings": "Žebříčky",
+        "interventions": "Aktivity",
+        "add": "Přidat",
+        "profile": "Profil",
+        "settings": "Nastavení"
+    },
+    "settingsPage": {
+        "settings": "Nastavení",
+        "basicInfo": "Základní info",
+        "avatar": "Avatar",
+        "change": "změnit",
+        "remove": "odstranit",
+        "addAvatar": "Přidat avatar",
+        "changeAvatar": "Změnit avatar",
+        "uploadAvatar": "Nahrát avatar",
+        "generateAvatar": "Vygenerovat avatar",
+        "generatedAvatarPreviewTitle": "Vyberte si avatara",
+        "useGeneratedAvatar": "Použít",
+        "generateAnotherAvatar": "Vygenerovat jiný",
+        "removeAvatar": "Odstranit avatar",
+        "cropAvatar": "Oříznout avatar",
+        "imageTooLarge": "Obrázek je příliš velký",
+        "failedToUploadAvatar": "Nepodařilo se nahrát avatar",
+        "failedToGenerateAvatar": "Nepodařilo se vygenerovat avatar",
+        "failedToRemoveAvatar": "Nepodařilo se odstranit avatar",
+        "heightUnits": "Jednotky výšky",
+        "application": "Aplikace"
+    },
+    "rankingsPage": {
+        "actions": {
+            "openGroupActions": "Otevřít akce skupin",
+            "createGroup": "Vytvořit skupinu",
+            "joinGroup": "Připojit se ke skupině",
+            "viewAllGroups": "Zobrazit všechny skupiny",
+            "copyCode": "Kopírovat kód",
+            "back": "Zpět",
+            "leave": "Opustit",
+            "join": "Připojit",
+            "editGroup": "Upravit skupinu",
+            "shareCode": "Sdílet kód",
+            "deleteGroup": "Smazat skupinu"
+        },
+        "sections": {
+            "myGroups": "Moje skupiny",
+            "otherGroups": "Ostatní skupiny",
+            "allGroups": "Všechny skupiny"
+        },
+        "period": {
+            "weekly": "Týden",
+            "monthly": "Měsíc",
+            "yearly": "Rok"
+        },
+        "rank": {
+            "noRankYet": "Zatím bez pořadí",
+            "position": "{{rank}}. místo"
+        },
+        "states": {
+            "loading": "Načítám..."
+        },
+        "empty": {
+            "noOtherPublicGroups": "Zatím nejsou žádné další veřejné skupiny.",
+            "noGroupsYet": "Zatím nemáte žádné skupiny. Klepněte na (+) pro vytvoření nebo připojení.",
+            "noPublicGroupsFound": "Žádné veřejné skupiny nenalezeny.",
+            "noRankingsYet": "Zatím žádné pořadí. Získejte XP a objevte se v žebříčku!"
+        },
+        "form": {
+            "groupName": "Název skupiny",
+            "enterGroupName": "Zadejte název skupiny",
+            "visibility": "Viditelnost",
+            "public": "Veřejná",
+            "private": "Soukromá",
+            "publicHelp": "Kdokoliv může tuto skupinu najít a připojit se k ní z obrazovky žebříčku.",
+            "privateHelp": "Ke skupině se mohou připojit jen lidé s pozvánkovým kódem.",
+            "inviteCode": "Pozvánkový kód",
+            "enterInviteCode": "Zadejte pozvánkový kód",
+            "searchPublicGroups": "Hledat veřejné skupiny",
+            "notAvailable": "N/A",
+            "cropCover": "Oříznout obrázek",
+            "addCover": "Přidat obrázek",
+            "changeCover": "Změnit obrázek",
+            "removeCover": "Odebrat obrázek",
+            "imageTooLarge": "Vybraný obrázek je příliš velký. Maximální velikost je 5 MB."
+        },
+        "toast": {
+            "failedToLoadGroups": "Nepodařilo se načíst skupiny žebříčku",
+            "enterGroupName": "Zadejte prosím název skupiny",
+            "failedToCreateGroup": "Nepodařilo se vytvořit skupinu",
+            "enterInviteCode": "Zadejte prosím pozvánkový kód",
+            "joinedGroup": "Připojeno ke skupině {{groupName}}",
+            "joinedGroupSimple": "Připojeno ke skupině",
+            "invalidInviteCode": "Neplatný pozvánkový kód",
+            "failedToLoadLeaderboard": "Nepodařilo se načíst žebříček",
+            "leftGroup": "Skupina byla opuštěna",
+            "failedToLeaveGroup": "Nepodařilo se opustit skupinu",
+            "failedToJoinGroup": "Nepodařilo se připojit ke skupině",
+            "groupUpdated": "Skupina byla aktualizována",
+            "failedToUpdateGroup": "Nepodařilo se aktualizovat skupinu",
+            "groupDeleted": "Skupina byla smazána",
+            "failedToDeleteGroup": "Nepodařilo se smazat skupinu",
+            "codeCopied": "Kód zkopírován!",
+            "failedToCopyCode": "Nepodařilo se zkopírovat kód",
+            "failedToUploadImage": "Nepodařilo se nahrát obrázek. Zkuste to znovu.",
+            "failedToRemoveCover": "Nepodařilo se odebrat obrázek skupiny. Zkuste to znovu.",
+            "groupCreatedCoverUploadFailed": "Skupina byla vytvořena, ale nahrání obrázku selhalo."
+        },
+        "modal": {
+            "groupCreatedTitle": "Skupina vytvořena!",
+            "shareCodeWithOthers": "Sdílejte tento kód s ostatními:"
+        },
+        "alert": {
+            "leaveGroup": {
+                "title": "Opustit skupinu",
+                "message": "Opravdu chcete opustit tuto skupinu?"
+            },
+            "deleteGroup": {
+                "title": "Smazat skupinu",
+                "message": "Tato akce trvale smaže skupinu pro všechny členy. Pokračovat?"
+            }
+        }
+    },
+    "categories": {
+        "cardiovascular": "Kardiovaskulární",
+        "diabetology": "Diabetologie",
+        "standard_biochemistry": "Standardní biochemie",
+        "hormones": "Hormony",
+        "genetics": "Genetika",
+        "metabolism": "Metabolismus",
+        "body_composition": "Složení těla",
+        "hematology": "Hematologie",
+        "respiratory": "Respirační",
+        "general": "Obecné",
+        "lifestyle": "Životní styl",
+        "favourite": "Oblíbené"
+    },
+    "biomarkersPage": {
+        "title": "Trendy",
+        "edit": "upravit",
+        "noRecordsAvailable": "Žádné záznamy nejsou k dispozici",
+        "noRecordsYet": "Zatím nemáte žádné záznamy.",
+        "noActiveBiomarkers": "Žádné trendy",
+        "addFirstRecord": "Přidat první záznam",
+        "stateTitle": "Stav",
+        "biomarkerRange": "Zdravé rozmezí pro biomarker {{biomarkerName}} je {{min}} až {{max}} {{unit}}",
+        "bloodPressureRange": "Rozmezí pro zdravý systolický krevní tlak je {{sysMin}} až {{sysMax}} a pro diastolický je {{diaMin}} až {{diaMax}}.",
+        "vo2maxRange": "Zdravé rozmezí pro biomarker {{biomarkerName}} je od {{min}} {{unit}} výše.",
+        "biomarkerYourValue": "Vaše hodnota je aktuálně:",
+        "biomarkerAverageValue": "Vaše průměrná hodnota za poslední {{timePeriod}} je:",
+        "bloodPressureYourValue": "Vaše hodnota je aktuálně <strong>{{lastSys}}/{{lastDia}} {{unit}}</strong>",
+        "records": {
+            "title": "Záznamy",
+            "recordsValues": "Hodnoty záznamu"
+        },
+        "bioAgeStatus": {
+            "whatIs": "Co je biologický věk",
+            "description": "Váš biologický věk v této aplikaci slouží jako indikátor celkového zdraví vašeho těla a odráží aktuální stav klíčových biomarkerů. Na rozdíl od chronologického věku, který je pouze počtem let, které jste prožili, biologický věk poskytuje pohled na to, jak dobře vaše tělo funguje vzhledem k vašemu skutečnému věku. Je to cenný nástroj, který vám pomůže porozumět a zlepšit své zdraví sledováním vlivu životního stylu a environmentálních faktorů na vaše tělo."
+        },
+        "biomarkerState": {
+            "good": "Dobré",
+            "elevated": "Zvýšené",
+            "low": "Nízké",
+            "highRisk": "Vysoké riziko",
+            "veryLow": "Velmi nízké"
+        },
+        "bloodPressureState": {
+            "good": "Dobré",
+            "elevated": "Zvýšené",
+            "hyperLvl1": "Hypertenze stupeň 1",
+            "hyperLvl2": "Hypertenze stupeň 2",
+            "hyperCrisis": "Hypertenzní krize",
+            "low": "Nízké",
+            "veryLow": "Velmi nízké"
+        },
+        "vo2maxState": {
+            "poor": "Špatné",
+            "good": "Dobré",
+            "fair": "Průměrné",
+            "excellent": "Vynikající",
+            "superior": "Výjimečné"
+        },
+        "seeDetails": "Zobrazit detaily",
+        "noRecordsFound": "Nenalezeny žádné záznamy",
+        "relatedActivities": "Související aktivity",
+        "relatedActivityTitle": "Co jsou související aktivity?",
+        "relatedActivityDescription": "Související aktivity pomáhají měřit nebo zlepšovat tento biomarker. Můžete je přidat na kartě Aktivity.",
+        "whatIs": "O tomto biomarkeru",
+        "outsideHealthyRange": "Mimo zdravé rozmezí",
+        "recommendations": "Doporučení"
+    },
+    "authPage": {
+        "letsStart": "Začít",
+        "trackHealth": "Sledujte své zdraví",
+        "trackIndicators": "Sledujte klíčové zdravotní ukazatele na pár kliknutí. Buďte informovaní a proaktivní ohledně svého zdraví",
+        "basicInfo": "Základní informace",
+        "basicInfoDesc": "Pro správný výpočet všech zdravotních ukazatelů potřebujeme znát několik základních údajů",
+        "howToCallYou": "Jak vás máme oslovovat",
+        "name": "Jméno",
+        "dateOfBirth": "Datum narození",
+        "selectADate": "Zadejte datum",
+        "gender": "Pohlaví",
+        "country": "Země",
+        "selectCountry": "Vyberte zemi",
+        "findCountry": "Najít zemi",
+        "male": "Muž",
+        "female": "Žena",
+        "other": "Jiné",
+        "whatWeight": "Jaká je vaše hmotnost?",
+        "genderRequired": "Pohlaví je povinné",
+        "whatHeight": "Jaká je vaše výška?",
+        "privacyPolicy": "Zásady ochrany soukromí",
+        "medicalLiability": "Oznámení o lékařské odpovědnosti",
+        "medicalLiabilityText": "Tato aplikace není určena k lékařskému použití. Veškerý obsah je pouze orientační a neposkytuje lékařské poradenství.\nPokračováním souhlasíte s našimi",
+        "disclaimer": "Lékařské prohlášení",
+        "disclaimerText": "Tato aplikace poskytuje informace založené na údajích z krevních testů, ale nenahrazuje odborné lékařské poradenství. Normální rozsahy se mohou u osob se zdravotním stavem nebo v těhotenství lišit. Pro individuální poradenství se obraťte na zdravotnického pracovníka.",
+        "finishOnboarding": "Dokončit úvodní nastavení",
+        "startingApp": "Spouštění aplikace",
+        "welcome": "Vítejte v",
+        "forgotPassword": "Zapomněli jste heslo?",
+        "signUp": "Zaregistrovat se",
+        "logIn": "Přihlásit se",
+        "emailLabel": "E-mail",
+        "emailPlaceholder": "Zadejte svůj e-mail",
+        "passwordLabel": "Heslo",
+        "passwordPlaceholder": "Vaše heslo",
+        "loginTitle": "Přihlášení",
+        "alreadyHaveAccount": "Již máte účet?",
+        "signIn": "Přihlásit se",
+        "signInWithGoogle": "Přihlásit se pomocí Google",
+        "signInWithApple": "Přihlásit se pomocí Apple",
+        "signInWithEmail": "Přihlásit se pomocí e-mailu",
+        "userNotFound": "Tento uživatel zatím nemá účet. Prosím, nejprve se zaregistrujte.",
+        "forgotPassPage": {
+            "title": "Zapomenuté heslo",
+            "emailLabel": "E-mail",
+            "emailPlaceholder": "Zadejte svůj e-mail",
+            "resetButton": "Obnovit heslo",
+            "resetLinkSent": "Odkaz pro obnovení hesla byl odeslán na váš e-mail"
+        },
+        "signUpWithGoogle": "Registrace přes Google",
+        "signUpWithApple": "Registrace přes Apple",
+        "signUpWithEmail": "Registrace přes e-mail",
+        "errors": {
+            "userNotVerified": "Uživatel ještě není ověřen.",
+            "badCredentials": "Špatné přihlašovací údaje. Zkuste to prosím znovu.",
+            "unexpectedError": "Došlo k neočekávané chybě."
+        },
+        "registrationTitle": "Registrace",
+        "yourAccountTitle": "Váš účet",
+        "yourAccountText": "Budete potřebovat účet pro synchronizaci vašich dat a výsledků. Vaše data jsou bezpečně uložena a nejsou sdílena s nikým jiným než s vámi.",
+        "verifyEmailMessage": "Klikněte prosím na verifikační link v e-mailu {{email}}, pak můžete pokračovat v registraci.",
+        "emailNotVerifiedMessage": "Váš e-mail stále není ověřen.",
+        "headline": "Prodlužte si zdraví",
+        "subheadline": "Sledujte klíčové zdravotní ukazatele snadno a rychle. Buďte informovaní a aktivní ve svém přístupu ke zdraví.",
+        "emailVerifiedContinue": "E-mail ověřen, můžete pokračovat na další krok",
+        "weightAndHeight": "Hmotnost a výška",
+        "bmi": {
+            "yourBmi": "Vaše BMI",
+            "underweight": "podváha",
+            "normal": "normální",
+            "overweight": "nadváha",
+            "obese": "obezita"
+        },
+        "bloodTestResults": "Výsledky krevních testů",
+        "co2Tolerance": {
+            "title": "Tolerance CO₂",
+            "description": "Lepší tolerance CO₂ vede k efektivnějšímu využití kyslíku. Tělo se učí pracovat s kyslíkem účinněji, což zlepšuje energii a výkon.",
+            "step1": "Posaďte se pohodlně a normálně se nadechněte. <strong>Před měřením se nerozdýchávejte</strong>.",
+            "step2": "Normálně vydechněte, poté si zacpěte nos a zadržte dech",
+            "step3": "Přiložte prst na symbol otisku níže a držte ho, dokud nepocítíte první potřebu se nadechnout. Poté prst uvolněte a nadechněte se.",
+            "instructions": "Podržte palec na čtverci pro spuštění časovače",
+            "instructionsDuringTest": "Probíhá měření. Pusťte, jakmile ucítíte první náznaky potřeby se nadechnout.",
+            "wantToREtest": "Chcete test zopakovat?",
+            "clickHere": "Klikněte zde",
+            "successfullySaved": "CO₂ tolerance byla úspěšně uložena! Můžete nyní pokračovat na další krok.",
+            "badTechnique": "Pokud jste se po dokončení měření museli ještě hluboce rozdýchávat, měření nebylo správně provedeno a je třeba ho zopakovat.",
+            "saveAndContinue": "Uložit a pokračovat",
+            "hintModal": {
+                "title": "Co je to tolerance CO₂?",
+                "subtitle": "Klikni zde a zjisti více",
+                "description": "Tolerance CO₂ je schopnost těla zvládat vyšší hladiny oxidu uhličitého bez stresu. Zlepšuje dodávku kyslíku do buněk tím, že zvyšuje Bohrův efekt, kdy více CO₂ pomáhá uvolňovat kyslík z hemoglobinu. Lepší tolerance CO₂ podporuje metabolismus, zdraví srdce a odolnost vůči stresu - to vše je důležité pro dlouhověkost.",
+                "subTitle1": "Jak zlepšit toleranci CO₂?",
+                "text1": "Tolerance CO₂ se dá zvýšit dechovými cvičeními, jako je pomalé dýchání nosem, prodloužené výdechy a jemné zadržování dechu po výdechu. Praktiky jako box breathing (následné dýchání: nádech, zadržení, výdech, zadržení) pomáhají tělu zůstat klidné při vyšších hladinách CO₂. Začněte pomalu, buďte konzistentní a vaše tolerance se postupně zlepší."
+            }
+        },
+        "bloodCheck": {
+            "uploadPrompt": "Nahrajte výsledky svých testů a získejte přehled o biomarkerech, které potřebují vaši pozornost",
+            "fileInstructions": "Vyberte soubory PDF nebo obrázky s výsledky krevních testů. Doporučujeme odstranit všechny osobní údaje z vašich výsledků.",
+            "successMessage": "Vaše výsledky krevních testů byly uloženy.",
+            "uploadButton": "Nahrát soubor"
+        },
+        "notifications": {
+            "title": "Oznámení",
+            "description": "Rádi bychom vám zasílali oznámení, která vám připomenou vaše naplánované aktivity. Tyto připomínky vám pomohou zůstat konzistentní a co nejlépe využít váš personalizovaný plán.",
+            "allowButton": "Povolit oznámení",
+            "additionalInfo": "Nastavení můžete kdykoli změnit v nastavení oznámení zařízení.",
+            "permissionsGranted": "Oznámení jsou povolena",
+            "dailyReminderTime": "Čas denního připomenutí"
+        },
+        "healthSync": {
+            "title": "Synchronizace dat",
+            "heading": "Synchronizace s {{platform}}",
+            "description": "Vaše data použijeme k poskytnutí praktických zdravotních poznatků.\n\nZapněte všechny kategorie, abyste získali více datových poznatků a tipů.",
+            "enableButton": "Propojit s {{platform}}",
+            "success": "Úspěšně synchronizováno s {{platform}}",
+            "notAvailable": "Zdravotní data nejsou na tomto zařízení k dispozici.",
+            "error": "Při synchronizaci zdravotních dat došlo k chybě. Zkuste to prosím znovu."
+        },
+        "aboutYou": {
+            "title": "O vás",
+            "job": {
+                "title": "Jaký typ práce vykonáváte?",
+                "options": {
+                    "sedentary": "Sedavý",
+                    "sedentaryDescription": "Práce u stolu, minimální pohyb",
+                    "mixed": "Smíšený",
+                    "mixedDescription": "Částečně sezení, částečně aktivita",
+                    "active": "Aktivní",
+                    "activeDescription": "Na nohou, fyzické úkoly"
+                }
+            },
+            "sleep": {
+                "title": "Jak dlouho obvykle spíte každou noc?",
+                "options": {
+                    "under6": "Méně než 6 hodin",
+                    "6to7": "6 až 7 hodin",
+                    "7to8": "7 až 8 hodin",
+                    "8to9": "8 až 9 hodin",
+                    "over9": "Více než 9 hodin"
+                }
+            },
+            "diet": {
+                "title": "Jaký typ stravy dodržujete?",
+                "options": {
+                    "everything": "Vše",
+                    "everythingDescription": "Jíte všechny typy potravin",
+                    "vegetarian": "Vegetariánská",
+                    "vegetarianDescription": "Nejíte maso",
+                    "vegan": "Veganská",
+                    "veganDescription": "Vyhýbáte se všem živočišným produktům",
+                    "pescatarian": "Pescetariánská",
+                    "pescatarianDescription": "Jíte ryby, ne maso",
+                    "carnivore": "Masožravá",
+                    "carnivoreDescription": "Jíte převážně živočišné potraviny",
+                    "other": "Jiná",
+                    "otherDescription": "Vaše strava neodpovídá kategoriím"
+                }
+            },
+            "smoke": {
+                "title": "Kouříte?",
+                "options": {
+                    "no": "Ne",
+                    "occasional": "Příležitostně",
+                    "regular": "Pravidelně"
+                }
+            },
+            "stressLevel": {
+                "title": "Jak stresovaní jste byli v posledních dnech?"
+            },
+            "recommendedBiomarkers": {
+                "title": "Doporučené biomarkery k sledování",
+                "description": "Na základě vašeho profilu doporučujeme sledovat tyto biomarkery. Tyto markery také najdete v aplikaci v Profilu → Stav krve.",
+                "types": {
+                    "vitamins": "Vitamíny a minerály",
+                    "lipids": "Lipidy",
+                    "hormones": "Hormony"
+                }
+            }
+        }
+    },
+    "homePage": {
+        "bioAge": "Váš biologický věk",
+        "bioAgeTitle": "Biologický věk",
+        "goToDetail": "Přejít na detail",
+        "howSetBioAge": "Jak nastavit biologický věk",
+        "haveTheseBiomarkers": "Pro zobrazení vypočítaného biologického věku potřebujete mít alespoň záznamy pro tyto biomarkery",
+        "optionalBiomarkers": "Biologický věk je také upraven těmito volitelnými biomarkery",
+        "yourValue": "Vaše hodnota",
+        "healthyRange": "Zdravé rozmezí",
+        "noImprovementsNeeded": "Není třeba zlepšení",
+        "noImprovementsNeededText": "Skvělá práce! Nemáte žádné biomarkery, které by vyžadovaly zlepšení",
+        "whatNeedsImprovement": "Co je třeba zlepšit",
+        "noBiomarkersYet": "Žádné záznamy",
+        "noBiomarkersYetText": "Nahrajte své výsledky krevních testů a získejte přehled o biomarkerech, které potřebují vaši pozornost",
+        "howtoSetup": "jak jej nastavit?",
+        "linkAccount": {
+            "paragraph": "Vytvořte si účet, abyste bezpečně uložili svá data a zajistili, že nebudou ztracena",
+            "button": "Vytvořit účet"
+        },
+        "oldBloodworkAlert": {
+            "title": "Je čas na nové krevní testy",
+            "description": "Poslední je starší než 3 měsíce"
+        }
+    },
+    "profilePage": {
+        "title": "Ahoj",
+        "memberSince": "Člen od {{date}}",
+        "xp": "XP",
+        "level": "Úroveň",
+        "nextLevelAt": "Další úroveň při {{xp}} XP",
+        "maxLevel": "Max. úroveň",
+        "xpLeftToLevelUp": "Jen {{xp}} XP do dalšího levelu!",
+        "levels": {
+            "0": "Nováček",
+            "1": "Začátečník",
+            "2": "Challenger",
+            "3": "Strážce života",
+            "4": "Hrdina",
+            "5": "Ninja",
+            "6": "Mentor",
+            "7": "Mistr",
+            "8": "Šampion",
+            "9": "Legenda",
+            "10": "Nesmrtelný"
+        },
+        "enterYourName": "Zadejte své jméno",
+        "height": "Výška",
+        "weight": "Váha",
+        "enterHeight": "Zadejte svou výšku",
+        "enterWeight": "Zadejte svou váhu",
+        "dateOfBirth": "Datum narození",
+        "units": "Jednotky",
+        "selectUnit": "Vyberte jednotku",
+        "application": "Aplikace",
+        "weekStart": "Týden začíná",
+        "selectWeekStart": "Vyberte začátek týdne",
+        "sendFeedback": "Poslat zpětnou vazbu",
+        "requestSupport": "Požádat o prémium podporu",
+        "googleFit": "Google Fit",
+        "comingSoon": "Již brzy",
+        "exportData": "Exportovat data",
+        "basicInfo": "Základní informace",
+        "healthData": "Synchronizace dat",
+        "healthSyncDescription": "Automaticky synchronizovat zdravotní metriky z Apple Health",
+        "healthSyncNow": "Synchronizovat Nyní",
+        "healthSyncing": "Synchronizuji...",
+        "healthLastSync": "Naposledy synchronizováno",
+        "healthPermissionDenied": "Oprávnění zamítnuto. Povolte prosím v Nastavení.",
+        "healthPrivacyNotice": "Apple neumožňuje ověřit oprávnění. V případě pochybností nebo nefunkčnosti zkontrolujte Nastavení > Soukromí > Zdraví > Anti Age Club.",
+        "openSettings": "Otevřít Nastavení",
+        "healthNoDataHint": "Nebyla synchronizována žádná data. Pokud jste odmítli oprávnění, klepněte na 'Nastavení Zdraví' pro povolení přístupu.",
+        "cannotOpenSettings": "Nelze otevřít Nastavení",
+        "healthNotAvailable": "Zdravotní data nejsou na tomto zařízení k dispozici.",
+        "healthSyncSuccess": "Úspěšně synchronizováno {{count}} zdravotních záznamů.",
+        "healthSyncError": "Synchronizace zdravotních dat selhala. Zkuste to prosím znovu.",
+        "exportingRecords": "Exportuji záznamy",
+        "export": {
+            "addedAt": "Přidáno",
+            "biomarker": "Biomarker",
+            "value": "Hodnota",
+            "unit": "Jednotka"
+        },
+        "logout": "Odhlásit se",
+        "loggingIn": "Přihlašování",
+        "loggingOut": "Odhlašování",
+        "language": "Jazyk",
+        "selectLanguage": "Vyberte jazyk",
+        "removeAccount": "Odstranit účet",
+        "reallyRemoveAccount": "Opravdu chcete odstranit svůj účet? Tuto akci nelze vrátit zpět.",
+        "removingAccount": "Odstraňování účtu",
+        "accountRemoveFailMessage": "Něco se pokazilo. Zkuste to prosím znovu později."
+    },
+    "interventions": {
+        "breathwork": {
+            "title": "Dechové cvičení",
+            "safetyWarning": "Pokud pocítíte silné nutkání se nadechnout, zastavte cvičení, uklidněte dech a až poté pokračujte."
+        }
+    },
+    "interventionsPage": {
+        "title": "Aktivity",
+        "categories": {
+            "breathwork": "Dechová cvičení",
+            "bloodwork": "Krev a srdce",
+            "reminder": "Připomenutí"
+        },
+        "emptyState": {
+            "title": "Vaše cesta začíná zde",
+            "description": "Začněte tím, že prozkoumáte, co pro vás funguje nejlépe, a udělejte první krok k lepším návykům a trvalým změnám.",
+            "addButton": "Naplánovat aktivitu"
+        }
+    },
+    "interventionDetail": {
+        "deactivateIntervention": "Deaktivovat aktivitu",
+        "reallyDeactivateIntervention": "Opravdu chcete deaktivovat tuto aktivitu? Tuto akci nelze vrátit zpět.",
+        "description": "Popis",
+        "instructions": "Pokyny",
+        "unsubscribe": "Deaktivovat",
+        "markAsDone": "Přidat splnění",
+        "addRecordAndFinish": "Přidat záznam a dokončit",
+        "congratulations": "Gratulujeme!",
+        "congratulationsDescription": "Úspěšně jste splnili aktivitu",
+        "congratulationsDescriptionBreathwork": "Úspěšně jste dokončili dechové cvičení",
+        "completionRate": "Splněno od začátku",
+        "frequency": "Frekvence",
+        "done": "Počet splnění",
+        "dueIn": "Zbývající čas",
+        "startedOn": "Začátek",
+        "startBreathworkActivity": "Spustit trénink",
+        "round": "Série",
+        "noDueDate": "Nevyplněno",
+        "notStarted": "-",
+        "dueNow": "Dnes",
+        "breathworkInstructions": "Po stisknutí Start se spustí dechové cvičení s těmito fázemi:",
+        "totalDurationMin": "Celkový čas: {{duration}} min",
+        "relatedBiomarkers": "Související biomarkery",
+        "gotoPlanSetup": "Přejít na nastavení plánu",
+        "planSetupText": "Chcete-li dosáhnout pokroku v této aktivitě, vytvořte plán - přidejte dechové cvičení nebo nastavte připomenutí, abyste zůstali na správné cestě."
+    },
+    "newIntervention": {
+        "title": "Nová aktivita",
+        "instructions": "Instrukce",
+        "emptyState": {
+            "title": "Žádné dostupné aktivity",
+            "description": "Vypadá to, že všechny aktivity jsou již naplánovány."
+        }
+    },
+    "planIntervention": {
+        "startDate": "Datum začátku",
+        "timePeriod": "Časové období",
+        "countPer": "Počet na",
+        "notifications": "Oznámení",
+        "notificationsDescription": "Můžete si přidat notifikace pro jistotu, že nezapomenete na svou aktivitu",
+        "addNotification": "Přidat oznámení",
+        "editNotification": "Upravit oznámení",
+        "planIntervention": "Naplánovat aktivitu",
+        "notificationDate": "Datum oznámení",
+        "allowTitle": "Povolit oznámení",
+        "allowMessage": "Chcete-li přidat oznámení pro svou aktivitu, povolte prosím oznámení pro tuto aplikaci v nastavení zařízení.",
+        "frequency": "Frekvence",
+        "timesIn": "x za",
+        "notificationFrequencyMismatch": "Všimli jsme si, že počet oznámení je menší než plánovaná frekvence",
+        "savingPlan": "Ukládání plánu aktivity"
+    },
+    "editIntervention": {
+        "saveIntervention": "Uložit aktivitu",
+        "noNotificationsYet": "Zatím nemáte žádná oznámení. Přidejte jedno, abyste zůstali na správné cestě se svou aktivitou."
+    },
+    "addBiomarkerPage": {
+        "title": "Nový záznam",
+        "savingRecord": "Ukládání nového záznamu",
+        "lastValue": "Vaše poslední hodnota",
+        "enterValue": "Zadejte hodnotu",
+        "dateOfRecord": "Datum záznamu",
+        "selectADate": "Vyberte datum",
+        "searchBiomarker": "Hledat biomarker",
+        "selectUnit": "Vyberte jednotku",
+        "bloodwork": "Krevní testy",
+        "addManually": "Přidat ručně",
+        "uploadFile": "Nahrát soubor",
+        "bodyMetrics": "Tělesné metriky",
+        "weight": "Váha",
+        "other": "Jiné",
+        "trackLifestyle": "Životní styl",
+        "fillQuestionnaire": "Vyplnit dotazník"
+    },
+    "uploadPage": {
+        "title": "Přidat záznamy",
+        "parserLoading": {
+            "0": "Načítám soubor a připravuji data ke zpracování",
+            "1": "Analyzuji obsah dokumentu a hledám klíčové informace",
+            "2": "Extrahuji hodnoty biomarkerů z nalezených dat",
+            "3": "Kontroluji správnost nalezených hodnot a jejich strukturu",
+            "4": "Dokončuji zpracování a připravuji data k zobrazení"
+        },
+        "parserError": "Analýza výsledků vašich krevních testů selhala. Zkuste to prosím ještě jednou.",
+        "formAddMore": "+ Přidat další",
+        "formLoading": "Ukládám nové hodnoty...",
+        "formSuccess": "Vaše hodnoty byly úspěšně uloženy.",
+        "dateOfRecord": "Datum záznamu",
+        "selectADate": "Vyberte datum",
+        "filePasswordRequest": {
+            "header": "Zamčený soubor",
+            "message": "Tento soubor je chráněn heslem. Zadejte heslo pro jeho otevření"
+        },
+        "filePasswordReject": {
+            "header": "Nesprávné heslo"
+        },
+        "lowCertaintyWarning": "Následující bimarkery byly nalezeny s nízkou přesností. Zkontrolujte je prosím a potvrďte, že jsou správné."
+    },
+    "addAction": {
+        "header": "Přidat biomarkery",
+        "description": "Vyberte způsob přidání nových biomarkerů",
+        "options": {
+            "manual": "Manuálně",
+            "upload": "Nahráním souboru"
+        },
+        "fileNotFound": "Soubor nebyl nalezen",
+        "safetyDisclaimer": {
+            "title": "Bezpečnost především",
+            "text": "V zájmu ochrany vašeho soukromí zajistěte, aby byly veškeré osobní nebo citlivé údaje z laboratorních výsledků před jejich odesláním začerněny nebo odstraněny."
+        }
+    },
+    "purchasePage": {
+        "title": "Získejte premium",
+        "purchasedFailed": "Nákup selhal",
+        "purchasedFailedDesc": "Při koupi premium členství došlo k problému, prosíme zkuste akci opakovat",
+        "restoreText1": "Už jste si dříve zakoupili předplatné?",
+        "restoreText2": "Obnovte svůj nákup",
+        "feature1": "Neomezeně biomarkerů",
+        "feature1Desc": "Nahrajte své výsledky krevních testů, kolikrát chcete",
+        "feature2": "Neomezeně aktivit",
+        "feature2Desc": "Mějte svou rutinu pod kontrolou díky našim aktivitám",
+        "feature3": "Exportujte záznamy",
+        "feature3Desc": "Stáhněte si všechna svá data o měřeních do souboru CSV",
+        "feature4": "Prémiová emailová podpora",
+        "feature4Desc": "Mějte prioritu při řešení jakýchkoli možných problémů",
+        "joinJourney": "Začněte svou cestu",
+        "joinJourneyDesc": "Další uživatelé již sledují své biomarkery a mají své zdraví pod kontrolou.",
+        "review1": "Tato aplikace je intuitivní a snadno se používá. Chystaná integrace s aplikací pro zdraví bude jen další výhodou. Pokud to se sledováním svého zdraví a různých parametrů myslíte vážně, měli byste aplikaci vyzkoušet.",
+        "review2": "Snadné sledování mých biomarkerů. Zatím je to dobré.",
+        "review3": "Pomáhá mi sledovat všechny biomarkery na jednom místě a porovnávat je se společným měřítkem. Děkuji za tuto aplikaci.",
+        "maqTitle": "Časté dotazy",
+        "maqQ1": "Bude se platba obnovovat automaticky?",
+        "maqA1": "Všechny předplatné v aplikaci Anti Age Club se obnovují automaticky, aby se předešlo přerušení členství. Jakmile je členství z vaší strany zrušeno, členství vyprší v den, na který by připadala další platba.",
+        "maqQ2": "Dostanu refundaci, pokud se mi zakoupené členství nelíbí?",
+        "maqA2_ios": "Platby spravuje App Store, tudíž všechny refundace jsou ve správě společnosti Apple. K obdržení refundace je nutno kontaktovat App Store podporu do 14ti dní od zakoupení členství.",
+        "maqA2_android": "Platby spravuje Google Play, tudíž všechny refundace jsou ve správě společnosti Google. K obdržení refundace je nutno kontaktovat Google Play store podporu do 14ti dní od zakoupení členství.",
+        "maqQ3": "Jaku mohu zrušit členství?",
+        "maqA3_ios": "Členství můžete zrušit přes App Store.",
+        "maqA3_android": "Členství můžete zrušit přes Google Play.",
+        "buyTitle": "Vyberte si své členství",
+        "cancelAnytime": "Kdykoliv lze změnit nebo zrušit",
+        "terms_ios": "Koupě premium členství je zařizována a spravována Apple Storem. Zakoupené premium členství je vázáno výhradně na Apple ID, na kterém bylo zakoupení provedeno. Ve svém Apple Store účtu si můžeš změnit nebo zrušit své členství.",
+        "terms_android": "Koupě premium členství je zařizována a spravována Google Play. Zakoupené premium členství je vázáno výhradně na Google účet, na kterém bylo zakoupení provedeno. Ve svém Google Play účtu si můžeš změnit nebo zrušit své členství.",
+        "noProductsAlert_ios": "Nepodařilo se nám načíst App Store produkty. Prosím přihlas se do App Storu až tě aplikace vyzve a následně zkus znovu navštívit tuto stránku.",
+        "noProductsAlert_android": "Nepodařilo se nám načíst Google Play produkty. Prosím přihlas se do Google Play až tě aplikace vyzve a následně zkus znovu navštívit tuto stránku."
+    },
+    "premium": {
+        "becomePremium": "STAŇTE SE PREMIUM",
+        "premiumMember": "Premium člen",
+        "premiumBannerDesc": "Odemkněte všechny prémiové funkce a užívejte si aplikaci bez omezení.",
+        "moreAbout": "Více o Premium členství",
+        "expired": "Vaše premium členství vypršelo",
+        "expiredDesc": "Pokud chcete pokračovat v užívání všech prémiových funkcí, obnovte své členství.",
+        "renew": "Obnovit",
+        "premiumFeaturesModal": {
+            "title": "Toto je premium funkce",
+            "description": "S členstvím Premium máte přístup k více funkcím a můžete používat Anti Age Club bez omezení.",
+            "feature1": "Přidávejte neomezeně biomarkerů",
+            "feature2": "Přidávejte neomezeně aktivit",
+            "feature3": "Exportujte si své záznamy"
+        },
+        "premiumPurchasedModal": {
+            "title": "Nyní jste premium člen!",
+            "description": "Děkujeme vám za váš nákup. Nyní si můžete užívat Anti Age Club naplno."
+        }
+    },
+    "survey": {
+        "error": "Omlouváme se, ale v tuto chvíli se nepodařilo načíst data. Zkuste to prosím znovu později.",
+        "alreadyAnswered": "Na tento dotazník jste již odpověděli. Své odpovědi můžete upravit níže."
+    },
+    "featuresSurvey": {
+        "form": {
+            "successMessage": "Děkujeme za vaši zpětnou vazbu!",
+            "failMessage": "Něco se pokazilo. Zkuste to prosím znovu.",
+            "submitLabel": "Odeslat dotazník"
+        }
+    },
+    "featuresSurveyBanner": {
+        "title": "Chybí vám nějaká funkce?",
+        "description": "Dejte nám vědět, které funkce byste chtěli vidět v aplikaci vyplněním našeho dotazníku.",
+        "button": "Vyplnit dotazník"
+    },
+    "dailySurvey": {
+        "button": "Odeslat",
+        "alreadyAnswered": "Dnes jste již odpověděli. Nový dotazník se objeví zítra. Dnešní odpovědi můžete upravit níže.",
+        "form": {
+            "successMessage": "Vaše odpovědi byly úspěšně uloženy.",
+            "failMessage": "Něco se pokazilo. Zkuste to prosím znovu."
+        }
+    },
+    "biomarkers": {
+        "bloodPressure": {
+            "systolic": "Systolický",
+            "diastolic": "Diastolický"
+        }
+    },
+    "alerts": {
+        "authRequired": {
+            "title": "Omlouváme se",
+            "description": "Pro používání této funkce je potřeba mít vytvořený účet.",
+            "button": "Vytvořit účet"
+        }
+    },
+    "biologicalAgeBanner": {
+        "title": "Biologický věk",
+        "howToSetUp": "Jak nastavit?"
+    },
+    "bodyStatus": {
+        "title": "Stav těla",
+        "addMetric": "Přidat"
+    },
+    "bloodStatus": {
+        "title": "Stav krve",
+        "tag": {
+            "low": "Nízké",
+            "normal": "Dobré",
+            "high": "Vysoké",
+            "borderline-low": "Hraniční",
+            "borderline-high": "Hraniční",
+            "unknown": "?"
+        },
+        "target": "Cíl",
+        "current": "Aktuální"
+    },
+    "stressLevel": {
+        "title": "Úroveň stresu",
+        "value": {
+            "0": "Žádný stres",
+            "1": "Velmi nízký stres",
+            "2": "Nízký stres",
+            "3": "Mírný stres",
+            "4": "Vysoký stres",
+            "5": "Výrazný stres"
+        }
+    },
+    "sleepQuality": {
+        "title": "Kvalita spánku",
+        "value": {
+            "1": "Špatná",
+            "3": "Průměrná",
+            "5": "Skvělá"
+        }
+    },
+    "timePeriod": {
+        "week": "týden",
+        "month": "měsíc",
+        "year": "rok"
+    },
+    "breathAnimation": {
+        "inhale": "Nádech",
+        "hold": "Zadržet",
+        "exhale": "Výdech",
+        "begin": "Začít",
+        "pause": "Pauza"
+    },
+    "interventionsStatus": {
+        "title": "Aktivity",
+        "noInterventions": "Žádné aktivity",
+        "noInterventionsText": "Začněte svou cestu za zdravím přidáním první aktivity",
+        "noPendingInterventions": "Žádné čekající aktivity. Vše je hotovo!"
+    },
+    "interventionCard": {
+        "done": "splněno",
+        "dueNow": "končí dnes",
+        "dueIn": "končí za",
+        "nextIn": "další za"
+    },
+    "profile": {
+        "bioAge": {
+            "title": "Biologický věk",
+            "yearsOlder": "let starší",
+            "yearsYounger": "let mladší"
+        },
+        "streak": {
+            "current": "Aktuální série",
+            "best": "Nejlepší série"
+        },
+        "bodyStatus": "Stav těla",
+        "mindStatus": "Stav mysli",
+        "bloodStatus": "Stav krve",
+        "breathStatus": "Stav dechu",
+        "addNew": "Přidat",
+        "noRecordsYet": "Zatím nemáte žádné záznamy",
+        "addNewRecord": "Přidat nový záznam",
+        "status": {
+            "overallStatus": "Celkový stav",
+            "good": "Dobré",
+            "needFocus": "Potřebuje pozornost",
+            "bad": "Špatné"
+        },
+        "body": {
+            "co2Tolerance": "CO₂ tolerance",
+            "powerLevel": "Síla",
+            "bmi": "BMI"
+        },
+        "mind": {
+            "low": "Nízká",
+            "medium": "Střední",
+            "high": "Vysoká"
+        },
+        "blood": {
+            "noResultsYet": "Zatím žádné výsledky",
+            "addFirstBiomarkers": "Přidejte své první biomarkery",
+            "overview": "Přehled krve",
+            "inRange": "V normě",
+            "borderline": "Hraniční",
+            "outOfRange": "Mimo normu",
+            "statusHigh": "Vysoký",
+            "statusLow": "Nízký",
+            "statusBorderline": "Hraniční",
+            "statusInRange": "V normě",
+            "target": "Cíl je {{value}}"
+        },
+        "levels": {
+            "title": "Co jsou úrovně?",
+            "description": "Úrovně představují váš postup k delšímu, zdravějšímu životu. Každý den, kdy dokončíte aktivity, které zlepšují vaši odolnost, získáte zkušenosti a posunete se na vyšší úroveň. S rostoucí úrovní se to odráží na konzistentních zdravých návycích, které zesilují vaše tělo a zlepšují vaši celkovou kvalitu života.",
+            "levelLabel": "ÚROVEŇ"
+        }
+    },
+    "durability": {
+        "title": "ODOLNOST",
+        "trendInLastDays": "za posledních {{count}} dní",
+        "valueUnknown": "?",
+        "noValue": "—",
+        "status": {
+            "good": "Dobré",
+            "needsAttention": "Potřebuje pozornost",
+            "bad": "Špatné"
+        },
+        "lastUpdated": "Aktualizováno {{date}}",
+        "composition": {
+            "body": "TĚLO",
+            "blood": "KREV",
+            "mind": "MYSL",
+            "breath": "DECH"
+        },
+        "missingDataTitle": "CHYBÍ POVINNÁ DATA",
+        "missingDataBody": "K výpočtu odolnosti potřebujeme alespoň několik základních biomarkerů.",
+        "optional": "Volitelné",
+        "info": {
+            "title": "Jak funguje odolnost",
+            "intro": "Odolnost je vaše celkové zdravotní skóre (až 100 %), které spojuje krevní markery, dýchání, psychický stav a fyzickou kondici do jedné hodnoty. Zlepšení kterékoli z těchto oblastí – lepší biomarkery, silnější plíce, nižší stres nebo více pohybu – zvýší vaši odolnost a odrazí vyváženější, odolnější tělo.",
+            "compositionTitle": "Složení odolnosti",
+            "breakdownBody": "Tělo",
+            "breakdownMind": "Mysl",
+            "breakdownBlood": "Krev",
+            "breakdownBreath": "Dech",
+            "percent20": "20 %",
+            "percent30": "30 %",
+            "weightsNote": "Každý typ biomarkeru ovlivňuje odolnost jinou vahou. Krevní a dechové biomarkery mají na odolnost větší vliv než biomarkery těla a mysli."
+        }
+    },
+    "aiSummary": {
+        "title": "AI Souhrn",
+        "readMore": "přečíst více",
+        "new": "nové",
+        "stale": "Právě se vytváří nový souhrn. Může to trvat až 5 minut...",
+        "bodyStatusReport": "Zpráva o stavu těla",
+        "bloodStatusReport": "Zpráva o stavu krve",
+        "activitiesReport": "Zpráva o aktivitách",
+        "noSummaryYet": "Analyzujeme vaše data. Váš osobní souhrn bude brzy připraven.",
+        "nextIn_one": "Další za {{count}} den",
+        "nextIn_few": "Další za {{count}} dny",
+        "nextIn_many": "Další za {{count}} dnů",
+        "nextIn_other": "Další za {{count}} dní",
+        "unchanged": "Bez změn",
+        "noDataForSummary": {
+            "general": "Pro vytvoření souhrnu je potřeba zadat ještě {{count}} {{plural}}.",
+            "plurals": {
+                "bloodwork_one": "marker",
+                "bloodwork_few": "markery",
+                "bloodwork_many": "markerů",
+                "bloodwork_other": "markerů",
+                "activities_one": "aktivitu",
+                "activities_few": "aktivity",
+                "activities_many": "aktivit",
+                "activities_other": "aktivit",
+                "body_one": "metriku",
+                "body_few": "metriky",
+                "body_many": "metrik",
+                "body_other": "metrik"
+            }
+        },
+        "disclaimer": "Tato zpráva má pouze informativní charakter. Jakékoli doporučení či úpravy životního stylu je nutné předem konzultovat s ošetřujícím lékařem."
+    }
+}

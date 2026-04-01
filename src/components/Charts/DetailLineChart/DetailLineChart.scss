@@ -1,0 +1,42 @@
+.detail-line-chart.chart-wrapper {
+    display: block;
+    background: transparent;
+    padding: 20px 0;
+    margin-left: -24px;
+
+    .MuiChartsGrid-horizontalLine,
+    .MuiChartsGrid-verticalLine {
+        stroke: var(--light-grey);
+    }
+
+    .MuiChartsAxis-root {
+        &.MuiChartsAxis-left {
+            display: none;
+        }
+
+        &.MuiChartsAxis-right {
+            .MuiChartsAxis-line {
+                display: none;
+            }
+            .MuiChartsAxis-tickLabel {
+                color: #ffffff;
+                fill: #ffffff;
+                font-family: Montserrat-Bold;
+            }
+        }
+    }
+
+    div > svg > g > g > .MuiMarkElement-root:last-child {
+        fill: var(--green);
+        scale: 1.6;
+        stroke: rgba(93, 216, 208, 0.4);
+        stroke-width: 8px;
+        //border: 16px solid rgba(93,216,208, .4);
+        //box-shadow: 10px 5px 5px red;
+        //filter: drop-shadow( 0px 0px 9px rgba(93,216,208, .4));
+    }
+}
+
+.custom-line-chart-tooltip {
+    bottom: var(--chart-tooltip-bottom) !important;
+}

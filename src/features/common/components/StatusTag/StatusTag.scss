@@ -1,0 +1,43 @@
+.status-tag {
+    font-size: 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    padding: 0 10px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-family: Montserrat-SemiBold, sans-serif;
+    text-transform: lowercase;
+    position: relative;
+    overflow: hidden;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+
+    &.low {
+        background-color: var(--background-status-danger);
+        color: var(--text-status-danger);
+    }
+
+    &.borderline-low,
+    &.borderline-high {
+        background-color: var(--background-status-warning);
+        color: var(--text-status-warning);
+    }
+
+    &.normal {
+        background-color: var(--background-status-ok);
+        color: var(--text-status-ok);
+    }
+
+    &.high {
+        background-color: var(--background-status-danger);
+        color: var(--text-status-danger);
+    }
+
+    &.unknown {
+        background-color: var(--background-status-unknown);
+        color: var(--text-status-unknown);
+    }
+}

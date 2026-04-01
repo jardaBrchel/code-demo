@@ -1,0 +1,23 @@
+.list-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    min-height: 44px;
+    //--inner-padding-start: 0;
+    //--inner-padding-end: 0;
+    //--padding-start: 0;
+    //--padding-end: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    span {
+        font-family: Montserrat-Medium;
+    }
+
+    .icon-detail {
+        box-shadow: 0 4px 5px 0 rgba(34, 205, 174, 0.2);
+        border-radius: 50%;
+    }
+}

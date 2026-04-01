@@ -1,0 +1,88 @@
+.breathwork-modal {
+    ion-toolbar {
+        height: 56px;
+    }
+
+    .breathwork-modal-content {
+        height: 100%;
+
+        .breathwork-modal-content-disclaimer-required {
+            height: 100%;
+        }
+
+        .breathwork-modal-content-loading {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .breathwork-modal-content-animation {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+
+            .round-tracker {
+                font-family: Montserrat-Medium;
+                font-size: 24px;
+                line-height: 24px;
+                letter-spacing: 0;
+                color: var(--text-primary);
+                text-align: center;
+            }
+        }
+
+        .breathwork-modal-content-ready {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+
+            .instructions {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+                align-items: center;
+                justify-content: center;
+
+                .description {
+                    margin-top: 0;
+                    margin-bottom: 10px;
+                    font-family: Montserrat-Medium;
+                    font-size: 14px;
+                    color: var(--text-secondary);
+                    width: 240px;
+                    text-align: center;
+                }
+
+                .total-duration {
+                    color: var(--text-primary);
+                    font-family: Montserrat-SemiBold;
+                    font-size: 18px;
+                    font-weight: 600;
+                    font-style: semibold;
+                    line-height: 18px;
+                    margin-top: 16px;
+                }
+            }
+        }
+
+        .breathwork-modal-content-finished {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            justify-content: center;
+        }
+    }
+}

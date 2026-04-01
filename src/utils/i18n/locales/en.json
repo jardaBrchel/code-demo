@@ -1,0 +1,956 @@
+{
+    "general": {
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "done": "Done",
+        "years": "years",
+        "close": "Close",
+        "ok": "Ok",
+        "addedAt": "Added at",
+        "unit": "Unit",
+        "save": "Save",
+        "next": "Next",
+        "lbs": "lbs",
+        "kg": "kg",
+        "cm": "cm",
+        "ft": "ft",
+        "in": "in",
+        "age": "Age",
+        "feet": "Feet",
+        "inches": "Inches",
+        "requiredField": "This field is required",
+        "value": "Value",
+        "everyDay": "Every day",
+        "weekdaysShort": {
+            "su": "Su",
+            "mo": "Mo",
+            "tu": "Tu",
+            "we": "We",
+            "th": "Th",
+            "fr": "Fr",
+            "sa": "Sa"
+        },
+        "congratulations": "Congratulations!",
+        "error": "Error",
+        "we-are-sorry": "We're sorry",
+        "unlock": "Unlock",
+        "add": "Add",
+        "loading": "Loading",
+        "termsOfUse": "Terms of Service",
+        "privacyPolicy": "Privacy Policy",
+        "and": "and",
+        "operators": {
+            "lessThan": "Less than (<)",
+            "moreThan": "More than (>)",
+            "equals": "Equals (=)"
+        },
+        "password": "Password",
+        "sending": "Sending",
+        "sent": "Sent",
+        "minLengthError": "Minimum length is {{min}} characters",
+        "skip": "Skip",
+        "seconds": "seconds",
+        "minError": "Minimum value is {{min}}",
+        "maxError": "Maximum value is {{max}}",
+        "invalidEmail": "Please enter a valid email address",
+        "submit": "Submit",
+        "valueOperator": "Operator",
+        "record": "Record",
+        "upload": "Upload",
+        "plurals": {
+            "hours_one": "hour",
+            "hours_other": "hours",
+            "days_one": "day",
+            "days_other": "days",
+            "weeks_one": "week",
+            "weeks_other": "weeks",
+            "months_one": "month",
+            "months_other": "months",
+            "years_one": "year",
+            "years_other": "years"
+        },
+        "perDAY": "per day",
+        "perWEEK": "per week",
+        "perMONTH": "per month",
+        "perYEAR": "per year",
+        "yes": "Yes",
+        "no": "No",
+        "start": "Start",
+        "settings": "Settings",
+        "thisDay": "Today",
+        "thisWeek": "This week",
+        "thisMonth": "This month",
+        "thisYear": "This year",
+        "day": "Day",
+        "date": "Date",
+        "time": "Time",
+        "appleHealth": "Apple Health",
+        "healthConnect": "Health Connect"
+    },
+    "tabs": {
+        "home": "Home",
+        "trends": "Trends",
+        "rankings": "Rankings",
+        "interventions": "Activities",
+        "add": "Add",
+        "profile": "Profile",
+        "settings": "Settings"
+    },
+    "settingsPage": {
+        "settings": "Settings",
+        "basicInfo": "Basic info",
+        "avatar": "Avatar",
+        "change": "change",
+        "remove": "remove",
+        "addAvatar": "Add avatar",
+        "changeAvatar": "Change avatar",
+        "uploadAvatar": "Upload avatar",
+        "generateAvatar": "Generate avatar",
+        "generatedAvatarPreviewTitle": "Choose your avatar",
+        "useGeneratedAvatar": "Use",
+        "generateAnotherAvatar": "Generate another",
+        "removeAvatar": "Remove avatar",
+        "cropAvatar": "Crop avatar",
+        "imageTooLarge": "Image is too large",
+        "failedToUploadAvatar": "Failed to upload avatar",
+        "failedToGenerateAvatar": "Failed to generate avatar",
+        "failedToRemoveAvatar": "Failed to remove avatar",
+        "heightUnits": "Height units",
+        "application": "Application"
+    },
+    "rankingsPage": {
+        "actions": {
+            "openGroupActions": "Open group actions",
+            "createGroup": "Create group",
+            "joinGroup": "Join group",
+            "viewAllGroups": "View all groups",
+            "copyCode": "Copy code",
+            "back": "Go back",
+            "leave": "Leave",
+            "join": "Join",
+            "editGroup": "Edit group",
+            "shareCode": "Share code",
+            "deleteGroup": "Delete group"
+        },
+        "sections": {
+            "myGroups": "My Groups",
+            "otherGroups": "Other Groups",
+            "allGroups": "All groups"
+        },
+        "period": {
+            "weekly": "Weekly",
+            "monthly": "Monthly",
+            "yearly": "Yearly"
+        },
+        "rank": {
+            "noRankYet": "No rank yet",
+            "position": "#{{rank}} rank"
+        },
+        "states": {
+            "loading": "Loading..."
+        },
+        "empty": {
+            "noOtherPublicGroups": "No other public groups yet.",
+            "noGroupsYet": "No groups yet. Tap (+) to create or join a group.",
+            "noPublicGroupsFound": "No public groups found.",
+            "noRankingsYet": "No rankings yet. Earn XP to appear on the leaderboard!"
+        },
+        "form": {
+            "groupName": "Group Name",
+            "enterGroupName": "Enter group name",
+            "visibility": "Visibility",
+            "public": "Public",
+            "private": "Private",
+            "publicHelp": "Anyone can find and join this group from the rankings screen.",
+            "privateHelp": "Only people with the invite code can join this group.",
+            "inviteCode": "Invite Code",
+            "enterInviteCode": "Enter invite code",
+            "searchPublicGroups": "Search public groups",
+            "notAvailable": "N/A",
+            "cropCover": "Crop cover",
+            "addCover": "Add cover",
+            "changeCover": "Change cover",
+            "removeCover": "Remove cover",
+            "imageTooLarge": "Selected image is too large. Maximum size is 5 MB."
+        },
+        "toast": {
+            "failedToLoadGroups": "Failed to load rankings groups",
+            "enterGroupName": "Please enter a group name",
+            "failedToCreateGroup": "Failed to create group",
+            "enterInviteCode": "Please enter an invite code",
+            "joinedGroup": "Joined {{groupName}}",
+            "joinedGroupSimple": "Joined group",
+            "invalidInviteCode": "Invalid invite code",
+            "failedToLoadLeaderboard": "Failed to load leaderboard",
+            "leftGroup": "Left group",
+            "failedToLeaveGroup": "Failed to leave group",
+            "failedToJoinGroup": "Failed to join group",
+            "groupUpdated": "Group updated",
+            "failedToUpdateGroup": "Failed to update group",
+            "groupDeleted": "Group deleted",
+            "failedToDeleteGroup": "Failed to delete group",
+            "codeCopied": "Code copied!",
+            "failedToCopyCode": "Failed to copy code",
+            "failedToUploadImage": "Failed to upload image. Please try again.",
+            "failedToRemoveCover": "Failed to remove cover image. Please try again.",
+            "groupCreatedCoverUploadFailed": "Group created, but cover upload failed."
+        },
+        "modal": {
+            "groupCreatedTitle": "Group Created!",
+            "shareCodeWithOthers": "Share this code with others:"
+        },
+        "alert": {
+            "leaveGroup": {
+                "title": "Leave group",
+                "message": "Are you sure you want to leave this group?"
+            },
+            "deleteGroup": {
+                "title": "Delete group",
+                "message": "This will permanently delete this group for all members. Continue?"
+            }
+        }
+    },
+    "categories": {
+        "cardiovascular": "Cardiovascular",
+        "diabetology": "Diabetology",
+        "standard_biochemistry": "Standard Biochemistry",
+        "hormones": "Hormones",
+        "genetics": "Genetics",
+        "metabolism": "Metabolism",
+        "body_composition": "Body Composition",
+        "hematology": "Hematology",
+        "respiratory": "Respiratory",
+        "general": "General",
+        "lifestyle": "Lifestyle",
+        "favourite": "Favourite"
+    },
+    "biomarkersPage": {
+        "title": "Trends",
+        "edit": "edit",
+        "noRecordsAvailable": "No records available",
+        "noRecordsYet": "You do not have any records yet.",
+        "noActiveBiomarkers": "No active trends",
+        "addFirstRecord": "Add your first record",
+        "stateTitle": "State",
+        "biomarkerRange": "Range for healthy {{biomarkerName}} is {{min}} to {{max}} {{unit}}.",
+        "bloodPressureRange": "Range for healthy Systolic Blood pressure is {{sysMin}} to {{sysMax}} and for Diastolic is {{diaMin}} to {{diaMax}}.",
+        "vo2maxRange": "Range for healthy {{biomarkerName}} is from {{min}} {{unit}} up.",
+        "biomarkerYourValue": "Your value is currently:",
+        "biomarkerAverageValue": "Your average value for the last {{timePeriod}} is:",
+        "bloodPressureYourValue": "Your value is currently <strong>{{lastSys}}/{{lastDia}} {{unit}}</strong>",
+        "records": {
+            "title": "Records",
+            "recordsValues": "Record values"
+        },
+        "bioAgeStatus": {
+            "whatIs": "What is biological age",
+            "description": "Your biological age in this application serves as an indicator of your body's overall health, reflecting the current state of key biomarkers. Unlike chronological age, which is simply the number of years you've lived, biological age provides insight into how well your body is functioning relative to your actual age. It's a valuable tool to help you understand and improve your health by monitoring the effects of lifestyle and environmental factors on your body."
+        },
+        "biomarkerState": {
+            "good": "Good",
+            "elevated": "Elevated",
+            "low": "Low",
+            "highRisk": "High risk",
+            "veryLow": "Very low"
+        },
+        "bloodPressureState": {
+            "good": "Good",
+            "elevated": "Elevated",
+            "hyperLvl1": "Hypertension level 1",
+            "hyperLvl2": "Hypertension level 2",
+            "hyperCrisis": "Hypertensive Crisis",
+            "low": "Low",
+            "veryLow": "Very low"
+        },
+        "vo2maxState": {
+            "poor": "Poor",
+            "good": "Good",
+            "fair": "Fair",
+            "excellent": "Excellent",
+            "superior": "Superior"
+        },
+        "seeDetails": "See details",
+        "noRecordsFound": "No records found",
+        "relatedActivities": "Related activities",
+        "relatedActivityTitle": "What are related activities?",
+        "relatedActivityDescription": "Related activities helps with measuring or improving this biomarker. You can add them in the Activities tab.",
+        "whatIs": "About this biomarker",
+        "outsideHealthyRange": "Outside healthy range",
+        "recommendations": "Recommendations"
+    },
+    "authPage": {
+        "letsStart": "Let's start",
+        "trackHealth": "Track your health",
+        "trackIndicators": "Keep an eye on your key health indicators with just a few taps. Stay informed and proactive about your health",
+        "basicInfo": "Basic information",
+        "basicInfoDesc": "To properly calculate all the health indicators, we need to know few basic stuff",
+        "howToCallYou": "How should we call you",
+        "name": "Name",
+        "dateOfBirth": "Date of birth",
+        "selectADate": "Select a date",
+        "gender": "Gender",
+        "country": "Country",
+        "selectCountry": "Select country",
+        "findCountry": "Find country",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "whatWeight": "What is your weight?",
+        "genderRequired": "Gender is required",
+        "whatHeight": "What is your height?",
+        "privacyPolicy": "Privacy Policy",
+        "medicalLiability": "Notice of Medical Liability",
+        "medicalLiabilityText": "This application is not intended for medical use. All content is for guidance only and does not provide medical advice.\n By continuing you agree with our",
+        "disclaimer": "Medical disclaimer",
+        "disclaimerText": "This app provides informational insights based on blood test data but is not a substitute for professional medical advice. Normal ranges may vary for individuals with medical conditions or pregnancy. Consult a healthcare professional for personalized guidance.",
+        "finishOnboarding": "Finish onboarding",
+        "startingApp": "Starting application",
+        "welcome": "Welcome to the",
+        "forgotPassword": "Forgot password?",
+        "signUp": "Sign Up",
+        "logIn": "Log In",
+        "emailLabel": "E-mail",
+        "emailPlaceholder": "Enter your e-mail",
+        "passwordLabel": "Password",
+        "passwordPlaceholder": "Your password",
+        "loginTitle": "Login",
+        "alreadyHaveAccount": "Already have an account?",
+        "signIn": "Sign in",
+        "signInWithGoogle": "Sign in with Google",
+        "signInWithApple": "Sign in with Apple",
+        "signInWithEmail": "Sign in with e-mail",
+        "userNotFound": "This user does not have account yet. Please sign up first.",
+        "forgotPassPage": {
+            "title": "Forgot password",
+            "emailLabel": "E-mail",
+            "emailPlaceholder": "Enter your e-mail",
+            "resetButton": "Reset password",
+            "resetLinkSent": "Password reset link was sent to your email"
+        },
+        "signUpWithGoogle": "Sign up with Google",
+        "signUpWithApple": "Sign up with Apple",
+        "signUpWithEmail": "Sign up with Email",
+        "errors": {
+            "userNotVerified": "User not verified yet.",
+            "badCredentials": "Bad credentials. Please try again.",
+            "unexpectedError": "An unexpected error occurred."
+        },
+        "registrationTitle": "Registration",
+        "yourAccountTitle": "Your account",
+        "yourAccountText": "You will need an account to sync your data and results. Your data is securely stored and not shared with anyone but you.",
+        "verifyEmailMessage": "Please verify your email {{email}} via link we sent to your inbox, then you can continue in registration.",
+        "emailNotVerifiedMessage": "Your e-mail is still not verified.",
+        "headline": "Let's increase your healthspan",
+        "subheadline": "Keep an eye on your key health indicators with just a few taps. Stay informed and proactive about your health.",
+        "emailVerifiedContinue": "E-mail verified, you can continue to the next step",
+        "weightAndHeight": "Weight and Height",
+        "bmi": {
+            "yourBmi": "Your BMI",
+            "underweight": "underweight",
+            "normal": "normal",
+            "overweight": "overweight",
+            "obese": "obese"
+        },
+        "bloodTestResults": "Blood test results",
+        "co2Tolerance": {
+            "title": "CO₂ Tolerance",
+            "description": "Better tolerance to CO₂ leads to more efficient use of oxygen. The body learns to work more efficiently with oxygen, which improves energy and performance.",
+            "step1": "Sit comfortably and take a normal breath. <strong>Do not hyperventilate before the measurement</strong>.",
+            "step2": "Exhale normally, then pinch your nose and hold your breath",
+            "step3": "Place your finger on the fingerprint symbol below and hold it until you feel the first urge to breathe. Then release and take a breath.",
+            "instructions": "Hold your thumb in the square to start the timer",
+            "instructionsDuringTest": "Measurements in progress. Let go as soon as you feel the first signs of the need to breathe.",
+            "wantToREtest": "Want to retest?",
+            "clickHere": "Click here",
+            "successfullySaved": "CO₂ was successfully saved! You can now continue to the next step.",
+            "badTechnique": "If you had to breathe deeply after completing the measurement, the measurement was not performed correctly and needs to be repeated.",
+            "saveAndContinue": "Save and continue",
+            "hintModal": {
+                "title": "What is CO₂ tolerance?",
+                "subtitle": "Click here to learn more",
+                "description": "CO₂ tolerance is the body’s ability to handle higher carbon dioxide levels without stress. It improves oxygen delivery to cells by enhancing the Bohr effect, where more CO₂ helps release oxygen from hemoglobin. Better CO₂ tolerance supports metabolism, heart health, and stress resilience — all important for longevity.",
+                "subTitle1": "How to improve CO₂ tolerance?",
+                "text1": "You can increase CO₂ tolerance with breath exercises like slow nasal breathing, extended exhales, and gentle breath holds after exhaling. Practices such as box breathing (inhale, hold, exhale, hold) help your body stay calm with higher CO₂. Start easy, stay consistent, and your tolerance will gradually improve."
+            }
+        },
+        "bloodCheck": {
+            "uploadPrompt": "Upload your labs results and get preview on what biomarkers need your attention",
+            "fileInstructions": "Pick PDF files or images with results of your bloodwork. We recommend you to remove all personal data from your results.",
+            "successMessage": "Your blood results have been saved.",
+            "uploadButton": "Upload file"
+        },
+        "notifications": {
+            "title": "Notifications",
+            "description": "We'd like to send you notifications to remind you about your scheduled activities. These gentle reminders help you stay consistent and make the most of your personalized plan.",
+            "allowButton": "Allow push notifications",
+            "additionalInfo": "You can change the settings anytime in the device notifications settings.",
+            "permissionsGranted": "Notifications are permitted",
+            "dailyReminderTime": "Daily journal reminder time"
+        },
+        "healthSync": {
+            "title": "Data synchronization",
+            "heading": "Synchronization with {{platform}}",
+            "description": "Your data will be used to give you actionable health insights.\n\nTurn all categories on to get more data insights and tips.",
+            "enableButton": "Connect {{platform}}",
+            "success": "Successfully synced with {{platform}}",
+            "notAvailable": "Health data is not available on this device.",
+            "error": "An error occurred while syncing health data. Please try again."
+        },
+        "aboutYou": {
+            "title": "About you",
+            "job": {
+                "title": "What type of job do you have?",
+                "options": {
+                    "sedentary": "Sedentary",
+                    "sedentaryDescription": "Desk work, minimal movement",
+                    "mixed": "Mixed",
+                    "mixedDescription": "Some sitting, some activity",
+                    "active": "Active",
+                    "activeDescription": "On feet, physical tasks"
+                }
+            },
+            "sleep": {
+                "title": "What is the optimal length of your sleep?",
+                "options": {
+                    "under6": "Less than 6 hours",
+                    "6to7": "6 to 7 hours",
+                    "7to8": "7 to 8 hours",
+                    "8to9": "8 to 9 hours",
+                    "over9": "More than 9 hours"
+                }
+            },
+            "diet": {
+                "title": "Which type of diet do you follow?",
+                "options": {
+                    "everything": "Everything",
+                    "everythingDescription": "You eat all types of food",
+                    "vegetarian": "Vegetarian",
+                    "vegetarianDescription": "You don’t eat meat",
+                    "vegan": "Vegan",
+                    "veganDescription": "You avoid all animal products",
+                    "pescatarian": "Pescatarian",
+                    "pescatarianDescription": "You eat fish, not meat",
+                    "carnivore": "Carnivore",
+                    "carnivoreDescription": "You eat mostly animal foods",
+                    "other": "Other",
+                    "otherDescription": "Your diet doesn’t fit categories"
+                }
+            },
+            "smoke": {
+                "title": "Do you smoke?",
+                "options": {
+                    "no": "No",
+                    "occasional": "Occasionally",
+                    "regular": "Regularly"
+                }
+            },
+            "stressLevel": {
+                "title": "How stressed have you been in last few days?"
+            },
+            "recommendedBiomarkers": {
+                "title": "Recommended biomarkers to track",
+                "description": "Based on your profile, we recommend you to track these biomarkers. You can also find these markers in the app under Profile → Blood Status.",
+                "types": {
+                    "vitamins": "Vitamins & Minerals",
+                    "lipids": "Lipids",
+                    "hormones": "Hormones"
+                }
+            }
+        }
+    },
+    "homePage": {
+        "bioAge": "Your biological age",
+        "bioAgeTitle": "Biological age",
+        "goToDetail": "Go to detail",
+        "howSetBioAge": "How to set up Biological Age",
+        "haveTheseBiomarkers": "To see calculated biological age, you need to have at least records for these biomarkers",
+        "optionalBiomarkers": "Biological age is also adjusted by these optional biomarkers",
+        "yourValue": "Your value",
+        "healthyRange": "Healthy range",
+        "noImprovementsNeeded": "No improvements needed",
+        "noImprovementsNeededText": "Great job! You have no biomarkers that need improvement",
+        "whatNeedsImprovement": "What needs improvement",
+        "noBiomarkersYet": "No records yet",
+        "noBiomarkersYetText": "Upload your blood results and get preview on what biomarkers need your attention",
+        "howtoSetup": "how to set up?",
+        "linkAccount": {
+            "paragraph": "Create an account to securely save your data and ensure it will not be lost",
+            "button": "Create account"
+        },
+        "oldBloodworkAlert": {
+            "title": "Time for new bloodwork",
+            "description": "Last one is over 3 months old"
+        }
+    },
+    "profilePage": {
+        "title": "Hello",
+        "memberSince": "Member since {{date}}",
+        "xp": "XP",
+        "level": "Level",
+        "nextLevelAt": "Next level at {{xp}} XP",
+        "maxLevel": "Max level",
+        "xpLeftToLevelUp": "Just {{xp}} XP left to level up!",
+        "levels": {
+            "0": "Novice",
+            "1": "Starter",
+            "2": "Riser",
+            "3": "Lifekeeper",
+            "4": "Hero",
+            "5": "Ninja",
+            "6": "Mentor",
+            "7": "Master",
+            "8": "Champion",
+            "9": "Legend",
+            "10": "Immortal"
+        },
+        "enterYourName": "Enter your name",
+        "height": "Height",
+        "weight": "Weight",
+        "enterHeight": "Enter your height",
+        "enterWeight": "Enter your weight",
+        "dateOfBirth": "Date of birth",
+        "units": "Units",
+        "selectUnit": "Select unit",
+        "application": "Application",
+        "weekStart": "Week starts on",
+        "selectWeekStart": "Select week start",
+        "sendFeedback": "Send feedback",
+        "requestSupport": "Request premium support",
+        "googleFit": "Google Fit",
+        "comingSoon": "Coming soon",
+        "exportData": "Export data",
+        "basicInfo": "Basic info",
+        "healthData": "Data synchronization",
+        "healthSyncDescription": "Automatically sync health metrics from Apple Health",
+        "healthSyncNow": "Sync Now",
+        "healthSyncing": "Syncing...",
+        "healthLastSync": "Last synced",
+        "healthPermissionDenied": "Permission denied. Please enable in Settings.",
+        "healthPrivacyNotice": "Apple does not allow us to verify permissions. If you are unsure or it doesn't work, check Settings > Privacy > Health > Anti Age Club.",
+        "openSettings": "Open Settings",
+        "healthNoDataHint": "No data synced. If you denied permissions, tap 'Health Settings' to grant access.",
+        "cannotOpenSettings": "Could not open Settings",
+        "healthNotAvailable": "Health data is not available on this device.",
+        "healthSyncSuccess": "Successfully synced {{count}} health records.",
+        "healthSyncError": "Failed to sync health data. Please try again.",
+        "exportingRecords": "Exporting records",
+        "export": {
+            "addedAt": "Added At",
+            "biomarker": "Biomarker",
+            "value": "Value",
+            "unit": "Unit"
+        },
+        "logout": "Logout",
+        "loggingIn": "Logging in",
+        "loggingOut": "Logging out",
+        "language": "Language",
+        "selectLanguage": "Select language",
+        "removeAccount": "Remove account",
+        "reallyRemoveAccount": "Are you sure you want to remove your account? This action cannot be undone.",
+        "removingAccount": "Removing account",
+        "accountRemoveFailMessage": "Something went wrong. Please try again later."
+    },
+    "interventions": {
+        "breathwork": {
+            "title": "Breathwork",
+            "safetyWarning": "If you feel a strong urge to inhale, stop the exercise, calm your breathing, and then continue."
+        }
+    },
+    "interventionsPage": {
+        "title": "Activities",
+        "categories": {
+            "breathwork": "Breathwork",
+            "bloodwork": "Bloodwork",
+            "reminder": "Reminder"
+        },
+        "emptyState": {
+            "title": "Your journey starts here",
+            "description": "Start by exploring what works best for you and take the first step toward better habits and lasting change.",
+            "addButton": "Plan new activity"
+        }
+    },
+    "interventionDetail": {
+        "deactivateIntervention": "Deactivate activity",
+        "reallyDeactivateIntervention": "Are you sure you want to deactivate this activity? This action cannot be undone.",
+        "description": "Description",
+        "instructions": "Instructions",
+        "unsubscribe": "Deactivate",
+        "markAsDone": "Add completion",
+        "addRecordAndFinish": "Add a record & finish",
+        "congratulations": "Congratulations!",
+        "congratulationsDescription": "You completed the activity",
+        "congratulationsDescriptionBreathwork": "You finished your breathing exercise",
+        "completionRate": "Total completion",
+        "frequency": "Frequency",
+        "done": "Completions",
+        "dueIn": "Due in",
+        "startedOn": "Started on",
+        "startBreathworkActivity": "Start training",
+        "round": "Round",
+        "noDueDate": "Not set",
+        "notStarted": "-",
+        "dueNow": "Today",
+        "breathworkInstructions": "Once you press Start, the breathing exercise will start with these phases:",
+        "totalDurationMin": "Total duration: {{duration}} min",
+        "relatedBiomarkers": "Related biomarkers",
+        "gotoPlanSetup": "Go to plan setup",
+        "planSetupText": "Want to make progress with this activity? Create a plan — add a breathing exercise or set a reminder to stay on track."
+    },
+    "newIntervention": {
+        "title": "New Activity",
+        "instructions": "Instructions",
+        "emptyState": {
+            "title": "No available activities",
+            "description": "Looks like all activities are already planned."
+        }
+    },
+    "planIntervention": {
+        "startDate": "Start date",
+        "timePeriod": "Time period",
+        "countPer": "Count per",
+        "notifications": "Notifications",
+        "notificationsDescription": "You can enable push notifications to help ensure you always complete your activities",
+        "addNotification": "Add notification",
+        "editNotification": "Edit notification",
+        "planIntervention": "Plan activity",
+        "notificationDate": "Notification date",
+        "allowTitle": "Enable notifications",
+        "allowMessage": "To add notifications for your activity, please enable notifications for this app in your device settings.",
+        "frequency": "Frequency",
+        "timesIn": "x in",
+        "notificationFrequencyMismatch": "We noticed that the number of notifications is less than the planned frequency",
+        "savingPlan": "Saving activity plan"
+    },
+    "editIntervention": {
+        "saveIntervention": "Save activity",
+        "noNotificationsYet": "You have no notifications yet. Add one to stay on track with your activity."
+    },
+    "addBiomarkerPage": {
+        "title": "Record new biomarker",
+        "savingRecord": "Saving new record",
+        "lastValue": "Your last value",
+        "enterValue": "Enter value",
+        "dateOfRecord": "Date of record",
+        "selectADate": "Select a date",
+        "searchBiomarker": "Search biomarker",
+        "selectUnit": "Select a unit",
+        "bloodwork": "Bloodwork",
+        "addManually": "Add manually",
+        "uploadFile": "Upload file",
+        "bodyMetrics": "Body metrics",
+        "weight": "Weight",
+        "other": "Other",
+        "trackLifestyle": "Lifestyle",
+        "fillQuestionnaire": "Fill in the questionnaire"
+    },
+    "uploadPage": {
+        "title": "Record biomarkers",
+        "parserLoading": {
+            "0": "Loading the file and preparing data for processing",
+            "1": "Analyzing the document and extracting key information",
+            "2": "Extracting biomarker values from the identified data",
+            "3": "Verifying the accuracy of extracted values and their structure",
+            "4": "Finalizing the process and preparing data for display"
+        },
+        "parserError": "Analysis of your blood tests results failed. Please try again later.",
+        "formAddMore": "+ Add more",
+        "formLoading": "Saving new biomarkers...",
+        "formSuccess": "Your biomarkers were successfully saved.",
+        "dateOfRecord": "Date of record",
+        "selectADate": "Select a date",
+        "filePasswordRequest": {
+            "header": "Locked file",
+            "message": "This file is password protected. Please enter the password to unlock it."
+        },
+        "filePasswordReject": {
+            "heading": "Wrong password"
+        },
+        "lowCertaintyWarning": "Following biomarkers were found with low acccertainty. Please check them and confirm they are correct."
+    },
+    "addAction": {
+        "header": "Add new biomarkers",
+        "description": "Choose a way to add a new biomarkers",
+        "options": {
+            "manual": "Add manually",
+            "upload": "Upload a file"
+        },
+        "fileNotFound": "File not found",
+        "safetyDisclaimer": {
+            "title": "Safety first",
+            "text": "To protect your privacy, please ensure any personal or sensitive information is blacked out or removed from your lab results before uploading them."
+        }
+    },
+    "purchasePage": {
+        "title": "Go Premium Today",
+        "purchasedFailed": "Purchase failed",
+        "purchasedFailedDesc": "Some problem occurred when purchasing a premium membership, please try this action again.",
+        "restoreText1": "Already purchased subscription?",
+        "restoreText2": "Restore purchase",
+        "feature1": "Add unlimited biomarkers",
+        "feature1Desc": "Upload your blood results as many times as you want",
+        "feature2": "Add unlimited activities",
+        "feature2Desc": "Have your routine under control with our activities",
+        "feature3": "Export records",
+        "feature3Desc": "Download all your measurements data in a CSV file",
+        "feature4": "Premium email support",
+        "feature4Desc": "Have the priority for solving any possible stuff",
+        "joinJourney": "Join the journey",
+        "joinJourneyDesc": "Other users already tracking their biomarkers and having their health under control",
+        "review1": "This app is intuitive and easy to use. The upcoming integration with the health app will be just another advantage. If you are serious about tracking your health and various parameters, you should try the app.",
+        "review2": "Easy tracking of my biomarkers. So far so good.",
+        "review3": "Helps me to track all my biomarkers in one place and compare with common benchmark. Thank you for this app.",
+        "maqTitle": "Most asked questions",
+        "maqQ1": "Will this payment renew automatically?",
+        "maqA1": "All Anti Age Club subscriptions renew automatically for your convenience and to avoid any interruption of service. As soon as the auto-renewal is disabled by the cancelling it on the payment platform, your subscription will expire on the next schedule payment date.",
+        "maqQ2": "Do I get a refund if I won't like the membership?",
+        "maqA2_ios": "Payments handled by an App Store, such as in-app purchases, can be refunded and approved only by Apple. To receive a refund from  Apple you need to contact an App Store Support within 14 days from the date of purchase.",
+        "maqA2_android": "Payments handled by Google Play, such as in-app purchases, can be refunded and approved only by Google Play. To receive a refund from Google you need to contact Google Play Support within 14 days from the date of purchase.",
+        "maqQ3": "How Do I cancel my subscription?",
+        "maqA3_ios": "If you purchase a subscription in the app, you have to cancel it trough an App Store",
+        "maqA3_android": "If you purchase a subscription in the app, you have to cancel it trough Google Play store.",
+        "buyTitle": "Pick your membership",
+        "cancelAnytime": "You can switch between memberships or cancel them at any time",
+        "terms_ios": "In-app purchases and auto renewal will be handled, managed, maintained and governed by the Apple Media Services Terms and Conditions. In line with these terms, the subscription will automatically renew unless turned off in your iTunes Account Settings at least 24 hours prior to the end of your current subscription period. You can go to your iTunes Account settings to manage your subscription and turn off auto-renew. Your iTunes Account will be charged when the purchase is confirmed. The Premium account is tied to your Apple ID, where the purchase has been made.",
+        "terms_android": "In-app purchases and auto renewal will be handled, managed, maintained and governed by the Google Play Terms and Conditions. In line with these terms, the subscription will automatically renew unless turned off in your Google Play Account Settings at least 24 hours prior to the end of your current subscription period. You can go to your Google Play Account settings to manage your subscription and turn off auto-renew. Your Google Play Account will be charged when the purchase is confirmed. The Premium account is tied to your Google Account, where the purchase has been made.",
+        "noProductsAlert_ios": "We couldn't load the App Store products. Please log in to the App Store when you are prompted and then try to access this page again.",
+        "noProductsAlert_android": "We couldn't load the Google Play products. Please log in to the Google Play when you are prompted and then try to access this page again."
+    },
+    "premium": {
+        "becomePremium": "BECOME PREMIUM",
+        "premiumMember": "Premium member",
+        "premiumBannerDesc": "Unlock all premium features and enjoy the app without any limits.",
+        "moreAbout": "More about Premium",
+        "expired": "Your Premium membership expired",
+        "expiredDesc": "If you want to continue using all the premium features, you need to renew your membership.",
+        "renew": "Renew",
+        "premiumFeaturesModal": {
+            "title": "This is a premium function",
+            "description": "With Premium membership you are able to access more functions and use Anti Age Club without any limits",
+            "feature1": "Add unlimited biomarkers",
+            "feature2": "Add unlimited activities",
+            "feature3": "Export records"
+        },
+        "premiumPurchasedModal": {
+            "title": "You are now a premium member!",
+            "description": "Thank you for your purchase. Now you can enjoy Anti Age Club to the fullest."
+        }
+    },
+    "survey": {
+        "error": "We're sorry, but we were unable to load the data. Please try again later.",
+        "alreadyAnswered": "You have already answered this survey. You can edit your answers below."
+    },
+    "featuresSurvey": {
+        "form": {
+            "successMessage": "Thank you for your feedback!",
+            "failMessage": "Something went wrong. Please try again later.",
+            "submitLabel": "Submit survey"
+        }
+    },
+    "featuresSurveyBanner": {
+        "title": "Missing a feature?",
+        "description": "Let us know which ones you'd like to see in the app by taking our survey.",
+        "button": "Take survey"
+    },
+    "dailySurvey": {
+        "button": "Submit",
+        "alreadyAnswered": "You have already answered this survey today. New survey will appear tomorrow. You can edit your answers below.",
+        "form": {
+            "successMessage": "Your answers were successfully saved.",
+            "failMessage": "Something went wrong. Please try again later."
+        }
+    },
+    "biomarkers": {
+        "bloodPressure": {
+            "systolic": "Systolic",
+            "diastolic": "Diastolic"
+        }
+    },
+    "alerts": {
+        "authRequired": {
+            "title": "We're sorry",
+            "description": "To use this feature, you need to create an account.",
+            "button": "Create account"
+        }
+    },
+    "biologicalAgeBanner": {
+        "title": "Biological Age",
+        "howToSetUp": "How to set up?"
+    },
+    "bodyStatus": {
+        "title": "Body status",
+        "addMetric": "Add"
+    },
+    "bloodStatus": {
+        "title": "Blood status",
+        "tag": {
+            "low": "Low",
+            "normal": "Good",
+            "high": "High",
+            "borderline-low": "Borderline",
+            "borderline-high": "Borderline",
+            "unknown": "?"
+        },
+        "target": "Target",
+        "current": "Current"
+    },
+    "stressLevel": {
+        "title": "Stress level",
+        "value": {
+            "0": "No stress",
+            "1": "Very low stress",
+            "2": "Low stress",
+            "3": "Moderate stress",
+            "4": "High stress",
+            "5": "Very high stress"
+        }
+    },
+    "sleepQuality": {
+        "title": "Sleep quality",
+        "value": {
+            "1": "Bad",
+            "3": "Average",
+            "5": "Excellent"
+        }
+    },
+    "timePeriod": {
+        "three_weeks": "3 weeks",
+        "week": "week",
+        "month": "month",
+        "year": "year"
+    },
+    "breathAnimation": {
+        "inhale": "Inhale",
+        "hold": "Hold",
+        "exhale": "Exhale",
+        "begin": "Begin",
+        "pause": "Pause"
+    },
+    "interventionsStatus": {
+        "title": "Activities",
+        "noInterventions": "No activities",
+        "noInterventionsText": "Start your wellness journey by adding your first activity",
+        "noPendingInterventions": "No pending interventions. All caught up!"
+    },
+    "interventionCard": {
+        "done": "done",
+        "dueNow": "due now",
+        "dueIn": "due in",
+        "nextIn": "next in"
+    },
+    "profile": {
+        "bioAge": {
+            "title": "Biological Age",
+            "yearsOlder": "years older",
+            "yearsYounger": "years younger"
+        },
+        "streak": {
+            "current": "Current Streak",
+            "best": "Best Streak"
+        },
+        "bodyStatus": "Body Status",
+        "mindStatus": "Mind Status",
+        "bloodStatus": "Blood Status",
+        "breathStatus": "Breath Status",
+        "addNew": "Add new",
+        "noRecordsYet": "You don't have any records yet",
+        "addNewRecord": "Add new record",
+        "status": {
+            "overallStatus": "Overall Status",
+            "good": "Good",
+            "needFocus": "Need Focus",
+            "bad": "Bad"
+        },
+        "body": {
+            "co2Tolerance": "CO₂ Tolerance",
+            "powerLevel": "Power Level",
+            "bmi": "BMI"
+        },
+        "mind": {
+            "low": "Low",
+            "medium": "Medium",
+            "high": "High"
+        },
+        "blood": {
+            "noResultsYet": "No results yet",
+            "addFirstBiomarkers": "Add your first biomarkers",
+            "overview": "Blood Overview",
+            "inRange": "In range",
+            "borderline": "Borderline",
+            "outOfRange": "Out of range",
+            "statusHigh": "High",
+            "statusLow": "Low",
+            "statusBorderline": "Borderline",
+            "statusInRange": "In Range",
+            "target": "Target is {{value}}"
+        },
+        "levels": {
+            "title": "What are levels?",
+            "description": "Levels represent your progress toward a longer, healthier life. Each time you complete daily activities that improve your Durability, you gain experience and level up. As your level increases, it reflects consistent healthy habits that strengthen your body and improve your overall quality of life.",
+            "levelLabel": "LEVEL"
+        }
+    },
+    "durability": {
+        "title": "DURABILITY",
+        "trendInLastDays": "in last {{count}} days",
+        "valueUnknown": "?",
+        "noValue": "—",
+        "status": {
+            "good": "Good",
+            "needsAttention": "Needs attention",
+            "bad": "Bad"
+        },
+        "lastUpdated": "Last updated {{date}}",
+        "composition": {
+            "body": "BODY",
+            "blood": "BLOOD",
+            "mind": "MIND",
+            "breath": "BREATH"
+        },
+        "missingDataTitle": "MISSING REQUIRED DATA",
+        "missingDataBody": "To calculate your durability, we need at least a few essential biomarkers.",
+        "optional": "Optional",
+        "info": {
+            "title": "How durability works",
+            "intro": "Durability is your overall health score (up to 100%) that combines your blood markers, breathing, mental state, and physical condition into one number. Improving any of these areas—like better biomarkers, stronger lungs, lower stress, or more activity—will raise your Durability and reflect a more balanced, resilient body.",
+            "compositionTitle": "Durability composition",
+            "breakdownBody": "Body",
+            "breakdownMind": "Mind",
+            "breakdownBlood": "Blood",
+            "breakdownBreath": "Breath",
+            "percent20": "20%",
+            "percent30": "30%",
+            "weightsNote": "Every type of biomarker affects durability with a different weight. Blood and breath biomarkers have a greater impact on durability than body and mind biomarkers."
+        }
+    },
+    "aiSummary": {
+        "title": "AI Summary",
+        "readMore": "read more",
+        "new": "new",
+        "bodyStatusReport": "Body status report",
+        "stale": "A new summary is being created. It may take a few minutes...",
+        "bloodStatusReport": "Blood status report",
+        "activitiesReport": "Activities report",
+        "noSummaryYet": "We are analyzing your data. Your personalized summary will be ready soon.",
+        "nextIn_one": "Next in {{count}} day",
+        "nextIn_other": "Next in {{count}} days",
+        "unchanged": "Unchanged",
+        "noDataForSummary": {
+            "general": "You need {{count}} more {{plural}} to generate a summary.",
+            "plurals": {
+                "bloodwork_one": "blood marker",
+                "bloodwork_few": "blood markers",
+                "bloodwork_many": "blood markers",
+                "bloodwork_other": "blood markers",
+                "activities_one": "activity",
+                "activities_few": "activities",
+                "activities_many": "activities",
+                "activities_other": "activities",
+                "body_one": "body metric",
+                "body_few": "body metrics",
+                "body_many": "body metrics",
+                "body_other": "body metrics"
+            }
+        },
+        "disclaimer": "This report has an informational purpose only. Any recommendations or lifestyle changes should be discussed with your healthcare provider in advance."
+    }
+}

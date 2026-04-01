@@ -1,0 +1,122 @@
+$max-size: 300px;
+$min-size: 100px;
+
+.breath-animation-container {
+    width: $max-size;
+    height: $max-size;
+    min-width: $min-size;
+    min-height: $min-size;
+    max-width: $max-size;
+    max-height: $max-size;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    .breath-animation-label {
+        color: var(--background-dark);
+        font-size: 14px;
+        font-family: Montserrat-SemiBold;
+        z-index: 15;
+        user-select: none;
+        width: $min-size;
+        height: $min-size;
+        text-transform: uppercase;
+        background: #ffffff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 40px 0px rgba(1, 4, 13, 0.4);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin-left: -$min-size / 2;
+        margin-top: -$min-size / 2;
+
+        &.paused {
+            background: #ff6b6b;
+            color: white;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.05);
+        }
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .breath-animation-circle-inner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        width: 100px; // Default min size, will be overridden by CSS custom properties
+        height: 100px; // Default min size, will be overridden by CSS custom properties
+        //   background: #01040d;
+        // border: 1px solid #A2CFCD;
+        // box-shadow: 0 0 60px 0px rgba(93,216,208,1), 0 0 20px 0px rgba(93,216,208,1) inset;
+        background: rgba(255, 255, 255, 0.25);
+        // background: rgba(93, 216, 208, 0.1);
+        // background: rgba(108, 93, 211, 0.3);
+        // box-shadow: 0 0 30px 0px rgba(255, 255, 255, 0.1) inset;
+        position: relative;
+        z-index: 10;
+
+        // CSS custom properties for animation
+        --target-size: 100px;
+        --animation-duration: 0ms;
+        transition:
+            width var(--animation-duration) linear,
+            height var(--animation-duration) linear;
+
+        &.animating {
+            width: var(--target-size);
+            height: var(--target-size);
+        }
+    }
+
+    .breath-animation-circle-outter {
+        position: absolute;
+        width: $max-size;
+        height: $max-size;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.15);
+        // box-shadow: 0 0 50px 0px rgba(255, 255, 255, 0.1) inset;
+        z-index: 5;
+    }
+
+    .breath-animation-pause-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 20;
+
+        .pause-indicator {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 12px 24px;
+            border-radius: 25px;
+            border: 2px solid white;
+        }
+    }
+}

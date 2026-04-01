@@ -1,0 +1,124 @@
+.plan-intervention-page {
+    .intervention-detail {
+        margin-bottom: 30px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .description {
+        margin-bottom: 30px;
+    }
+
+    .notifications {
+        margin-bottom: 30px;
+
+        .item-options-ios.item-options-end {
+            border-width: 0;
+        }
+
+        ion-item-sliding {
+            margin-bottom: 20px;
+        }
+    }
+
+    .frequency-inputs {
+        display: flex;
+        align-items: center;
+
+        .form-row {
+            margin-right: 20px;
+        }
+
+        > span {
+            display: inline-block;
+            white-space: nowrap;
+            margin: 0 20px;
+        }
+    }
+}
+
+.edit-plan {
+    h1 {
+        margin-bottom: 30px;
+    }
+}
+
+.notification-modal {
+    --height: 320px;
+
+    .notification-modal-content {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 0;
+
+        ion-list,
+        ion-button {
+            width: 100%;
+        }
+
+        .form {
+            width: 100%;
+
+            .form-row {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 14px;
+
+                .label {
+                    font-weight: bold;
+                    color: var(--text-secondary);
+                }
+
+                .input {
+                    flex-grow: 1;
+                    margin-left: 10px;
+                    text-align: right;
+                    max-width: 110px;
+
+                    ion-datetime-button {
+                        justify-content: flex-end;
+                    }
+
+                    ion-select #select-label {
+                        justify-content: flex-end;
+                    }
+
+                    &.day {
+                        max-width: 60px;
+                    }
+                }
+
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+        }
+
+        --ion-color-step-300: transparent;
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 30px;
+        right: 20px;
+        cursor: pointer;
+    }
+
+    .headline-3 {
+        // margin-top: 10px;
+    }
+
+    .modal-actions {
+        width: 100%;
+    }
+}

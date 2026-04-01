@@ -1,0 +1,69 @@
+.stress-picker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.stress-emoji {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.stress-headline {
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.stress-headline--green {
+    background-image: linear-gradient(
+        90deg,
+        var(--green),
+        var(--green-secondary)
+    );
+}
+
+.stress-headline--orange {
+    background-image: linear-gradient(
+        90deg,
+        var(--yellow),
+        var(--orange)
+    );
+}
+
+.stress-headline--red {
+    background-image: linear-gradient(90deg, var(--orange), var(--red));
+}
+
+.stress-range {
+    width: 100%;
+    --bar-background: var(--text-secondary);
+}
+
+.stress-range::part(tick),
+.stress-range::part(tick-active) {
+    width: 0;
+    height: 0;
+}
+
+.stress-range--green {
+    --bar-background-active: linear-gradient(
+        90deg,
+        var(--green),
+        var(--green-secondary)
+    );
+}
+
+.stress-range--orange {
+    --bar-background-active: linear-gradient(
+        90deg,
+        var(--yellow),
+        var(--orange)
+    );
+}
+
+.stress-range--red {
+    --bar-background-active: linear-gradient(90deg, var(--orange), var(--red));
+}

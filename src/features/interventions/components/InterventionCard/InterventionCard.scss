@@ -1,0 +1,81 @@
+.intervention-card {
+    font-family: Montserrat-Regular, sans-serif;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .intervention-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        .intervention-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #ffffff;
+            line-height: 1.5;
+        }
+
+        .intervention-progress {
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-family: Montserrat-Medium, sans-serif;
+            text-transform: capitalize;
+
+            img {
+                margin-right: 6px;
+            }
+        }
+    }
+
+    .intervention-schedule {
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: row;
+        gap: 8px;
+        flex-wrap: no-wrap;
+        justify-content: space-between;
+        align-items: center;
+
+        .due-date {
+            font-size: 10px;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-family: Montserrat-SemiBold, sans-serif;
+
+            &.urgent {
+                background-color: rgba(239, 83, 120, 0.15);
+                color: rgba(239, 83, 120, 1);
+            }
+
+            &.normal {
+                background: rgba(108, 93, 211, 0.15);
+                color: rgba(108, 93, 211, 1);
+            }
+
+            &.done {
+                background: rgba(93, 216, 208, 0.15);
+                color: rgba(93, 216, 208, 1);
+            }
+        }
+    }
+
+    &:last-child {
+        margin-bottom: 0;
+    }
+
+    &.completed {
+        .intervention-progress {
+            color: var(--green-secondary);
+        }
+    }
+
+    .xp-icon {
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+
+    }
+}

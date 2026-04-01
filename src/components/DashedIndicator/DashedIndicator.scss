@@ -1,0 +1,23 @@
+.dashed-indicator {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.dashed-indicator__svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.dashed-indicator__value {
+    position: relative;
+    z-index: 1;
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--text-primary);
+    letter-spacing: 0.5px;
+}

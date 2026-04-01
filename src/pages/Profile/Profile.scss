@@ -1,0 +1,72 @@
+.profile-settings-icon {
+    font-size: 24px;
+    color: var(--text-primary);
+}
+
+.profile-page {
+    .premium-member-label {
+        background: var(--dark-yellow);
+        display: inline-flex;
+        gap: 10px;
+        padding: 4px 10px;
+        border-radius: 8px;
+        align-items: center;
+        font-family: Montserrat-SemiBold;
+        font-size: 12px;
+        letter-spacing: 0;
+
+        img {
+            width: 12px;
+            height: 8px;
+        }
+    }
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 0 30px;
+    margin-top: 30px;
+}
+
+.profile-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profile-page__title {
+    padding-top: 8px;
+    margin-bottom: 0;
+}
+
+.profile-page__premium {
+    // no extra margin — gap: 30px from .profile-content handles spacing
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.profile-section__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.profile-section__title {
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--text-primary);
+}
+
+.profile-section__chevron {
+    font-size: 20px;
+    color: #fff;
+    opacity: 1;
+}

@@ -1,0 +1,144 @@
+.settings-page {
+    .settings-content {
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 32px;
+        margin-top: 16px;
+
+        h1.headline-1 {
+            margin-bottom: 24px;
+        }
+
+        .settings-section + .settings-section {
+            margin-top: 30px;
+        }
+
+        .card-inner {
+            padding: 16px;
+
+            ion-item {
+                --padding-start: 0;
+                --padding-end: 0;
+                --inner-border-width: 0;
+                --inner-padding-end: 0;
+                --background: transparent;
+                --color: var(--text-primary);
+                --min-height: 40px;
+                font-family: Montserrat-Medium;
+                font-size: 14px;
+            }
+
+            .card-section-header {
+                margin-bottom: 16px;
+            }
+
+            .settings-rows {
+                display: flex;
+                flex-direction: column;
+
+                // IonLabel used directly (date of birth, country, chevron rows, toggle rows)
+                ion-label:not(.row-value),
+                .row-label {
+                    font-family: Montserrat-Regular;
+                    font-size: 14px;
+                    color: var(--text-primary);
+                }
+
+                // IonInput / IonSelect label text rendered inside shadow DOM
+                ion-input::part(label),
+                ion-select::part(label) {
+                    font-family: Montserrat-Regular;
+                    font-size: 14px;
+                    color: var(--text-primary);
+                }
+
+                // IonInput typed value text
+                ion-input {
+                    --color: var(--text-secondary);
+                    --min-height: 40px;
+                    --padding-top: 0;
+                    --padding-bottom: 0;
+                    height: 40px;
+                    font-family: Montserrat-SemiBold;
+                }
+
+                // IonSelect selected value text (inside shadow DOM)
+                ion-select::part(text),
+                ion-select::part(placeholder) {
+                    font-family: Montserrat-SemiBold;
+                    color: var(--text-secondary);
+                }
+
+                // CountryPickerRow right-side IonLabel
+                ion-label.ion-text-right {
+                    font-family: Montserrat-SemiBold;
+                    color: var(--text-secondary);
+                }
+
+                .row-value {
+                    font-family: Montserrat-SemiBold;
+                    font-size: 14px;
+                    color: var(--text-secondary);
+                    text-align: right;
+                }
+
+                .row-chevron {
+                    font-size: 20px;
+                    color: var(--text-secondary);
+                    flex-shrink: 0;
+                }
+
+                .health-sync-section {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+
+                    .privacy-notice {
+                        font-family: Montserrat-Medium;
+                        font-size: 14px;
+                        color: var(--text-secondary);
+                        margin: 0;
+                    }
+
+                    .open-settings-link {
+                        color: var(--purple);
+                        text-decoration: underline;
+                        margin-left: 4px;
+                    }
+
+                    .sync-button {
+                        width: 100%;
+                        margin-bottom: 16px;
+                    }
+                }
+
+                ion-item.logout-row {
+                    margin-top: 4px;
+                    --border-style: solid;
+                    --border-color: rgba(255, 255, 255, 0.16);
+                    --border-width: 1px 0 0 0;
+                    padding-top: 12px;
+                }
+
+                ion-item.remove-account-row {
+                    .row-label {
+                        color: var(--red);
+                    }
+
+                    .row-chevron {
+                        color: var(--red);
+                    }
+                }
+            }
+
+            .version {
+                margin-top: 16px;
+                text-align: center;
+                font-family: Montserrat-Medium;
+                font-size: 14px;
+                color: var(--text-primary);
+                opacity: 0.3;
+            }
+        }
+    }
+}

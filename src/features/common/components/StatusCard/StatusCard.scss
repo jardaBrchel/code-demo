@@ -1,0 +1,57 @@
+.status-card {
+    background-color: var(--background-secondary);
+    border-radius: 12px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 16px;
+    padding-right: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    .icon {
+        width: 26px;
+        height: 26px;
+
+        img {
+            width: 26px;
+            height: 26px;
+        }
+
+        &.large {
+            width: 80px;
+            height: 80px;
+
+            img {
+                width: 80px;
+                height: 80px;
+            }
+        }
+    }
+
+    .title {
+        font-size: 16px;
+        font-weight: 600;
+        font-family: Montserrat-SemiBold, sans-serif;
+        color: #fff;
+        margin-top: 12px;
+        margin-bottom: 10px;
+    }
+
+    .description {
+        font-family: Montserrat-Regular;
+        font-size: 14px;
+        letter-spacing: 0;
+        line-height: 22px;
+        color: var(--text-secondary);
+        font-family: Montserrat-Regular, sans-serif;
+        margin: 0;
+        text-align: center;
+    }
+
+    .button {
+        margin-top: 16px !important;
+    }
+}

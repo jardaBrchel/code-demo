@@ -1,0 +1,25 @@
+.upload-loading {
+    background: var(--background-secondary);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+    .icon {
+        font-size: 34px;
+    }
+
+    p {
+        font-family: Montserrat-Medium;
+        font-size: 14px;
+        color: var(--text-primary);
+        letter-spacing: 0;
+        line-height: 22px;
+        font-weight: 600;
+        margin: 0;
+    }
+}

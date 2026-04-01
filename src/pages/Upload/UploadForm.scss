@@ -1,0 +1,50 @@
+.upload-form {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    & > ion-button.primary {
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .warning-icon {
+        color: #ffce54;
+        font-size: 1.5rem;
+        margin-right: 0.75rem;
+        flex-shrink: 0;
+    }
+
+    ion-button {
+        margin-top: 20px;
+    }
+
+    .in-onboarding {
+        position: fixed;
+        bottom: 60px;
+        width: calc(100% - 24px) !important;
+    }
+
+    .biomarker-list {
+        margin-top: 32px;
+        margin-left: -16px;
+        margin-right: -16px;
+
+        &.spacing-bottom {
+            padding-bottom: 80px;
+        }
+
+        .button.outlined {
+            width: calc(100% - 32px);
+            margin: 0 auto;
+        }
+    }
+
+    .biomarker-row {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin-bottom: 32px;
+    }
+}

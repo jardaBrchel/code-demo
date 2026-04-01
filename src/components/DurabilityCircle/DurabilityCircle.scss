@@ -1,0 +1,108 @@
+@keyframes durability-circle-wave {
+    0% {
+        stroke-dashoffset: 0;
+    }
+
+    100% {
+        stroke-dashoffset: -20;
+    }
+}
+
+.durability-circle__gradient-start,
+.durability-circle__gradient-end {
+    stop-color: inherit;
+}
+
+.durability-circle--good .durability-circle__gradient-start {
+    stop-color: var(--green);
+}
+
+.durability-circle--good .durability-circle__gradient-end {
+    stop-color: var(--green-secondary);
+}
+
+.durability-circle--medium .durability-circle__gradient-start {
+    stop-color: var(--yellow);
+}
+
+.durability-circle--medium .durability-circle__gradient-end {
+    stop-color: var(--orange);
+}
+
+.durability-circle--bad .durability-circle__gradient-start {
+    stop-color: var(--orange);
+}
+
+.durability-circle--bad .durability-circle__gradient-end {
+    stop-color: var(--red);
+}
+
+.durability-circle--neutral .durability-circle__gradient-start {
+    stop-color: var(--text-secondary);
+}
+
+.durability-circle--neutral .durability-circle__gradient-end {
+    stop-color: #FFFFFF;
+}
+
+.durability-circle {
+    width: 94px;
+    height: 94px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.durability-circle__svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.durability-circle__solid {
+    fill: none;
+    stroke-width: 2;
+}
+
+.durability-circle__dotted {
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 0.6 5;
+    animation: durability-circle-wave 2.5s cubic-bezier(0.5, 0, 0.25, 1) 1 forwards;
+
+    &--outer {
+        stroke-dasharray: 0.6 5.3;
+    }
+}
+
+.durability-circle__dotted--middle {
+    stroke-width: 2;
+}
+
+.durability-circle__dotted--outer {
+    stroke-width: 1;
+}
+
+.durability-circle__value {
+    position: relative;
+    z-index: 1;
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0.5px;
+    color: var(--text-primary);
+}
+
+.durability-circle--loading {
+    opacity: 0.4;
+    animation: durability-circle-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes durability-circle-pulse {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 0.7; }
+}
+

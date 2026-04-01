@@ -1,0 +1,211 @@
+.profile-blood-status {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.profile-blood-status__card {
+    padding: 12px;
+}
+
+.profile-blood-status__empty-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    background: rgba(4, 146, 219, 0.15);
+    height: 56px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+}
+
+.profile-blood-status__empty-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.profile-blood-status__empty-title {
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.profile-blood-status__empty-subtitle {
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 10px;
+    line-height: 10px;
+    color: var(--blue);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.profile-blood-status__arrow-icon {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.profile-blood-status__empty-icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 68px;
+    height: auto;
+    pointer-events: none;
+}
+
+.profile-blood-status__overview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 4px;
+    margin-top: 8px;
+}
+
+.profile-blood-status__overview .doughnut-chart {
+    display: block;
+    margin-right: 10px;
+}
+
+.profile-blood-status__legend {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.profile-blood-status__overview-title {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.profile-blood-status__legend-items {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-item__badge {
+    min-width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 10px;
+    line-height: 1;
+    padding: 0 4px;
+
+    &--ok {
+        background: var(--background-status-ok);
+        color: var(--green-secondary);
+    }
+
+    &--warning {
+        background: var(--background-status-warning);
+        color: var(--text-status-warning);
+    }
+
+    &--danger {
+        background: var(--background-status-danger);
+        color: var(--text-status-danger);
+    }
+}
+
+.legend-item__label {
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+}
+
+.profile-blood-status__divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.06);
+    margin: 12px 0;
+}
+
+.blood-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 10px 0;
+    gap: 8px;
+}
+
+.blood-row__left {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.blood-row__name {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blood-row__status {
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 10px;
+    line-height: 10px;
+
+    &--ok {
+        color: var(--text-status-ok);
+    }
+
+    &--warning {
+        color: var(--text-status-warning);
+    }
+
+    &--danger {
+        color: var(--text-status-danger);
+    }
+}
+
+.blood-row__right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.blood-row__value {
+    font-family: Montserrat-Bold, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blood-row__target {
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 10px;
+    line-height: 10px;
+    color: var(--text-secondary);
+    text-align: right;
+}

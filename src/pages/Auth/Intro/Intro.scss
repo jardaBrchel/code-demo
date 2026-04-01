@@ -1,0 +1,82 @@
+.intro-page-component {
+    ion-content {
+        --padding-start: 0;
+        --padding-end: 0;
+        height: 100vh;
+    }
+}
+
+.intro-page {
+    background-size: cover !important;
+    background: url("../../../../public/assets/imgs/auth/intro_bg.png")
+        no-repeat center;
+    text-align: center;
+    height: 100%;
+    padding: 0 14px 50px 14px;
+    display: flex;
+    flex-direction: column;
+
+    .logo {
+        width: 150px;
+        height: 22px;
+        position: absolute;
+        top: 60px;
+        left: 20px;
+    }
+    .welcome {
+        font-family: Montserrat-Bold;
+        font-size: 12px;
+        letter-spacing: 1px;
+        line-height: 16px;
+        text-transform: uppercase;
+    }
+
+    .welcome-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: flex-start;
+        margin-bottom: 20px;
+        padding-left: 0;
+        z-index: 10;
+    }
+
+    .gradient-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50%;
+        background: linear-gradient(
+            to top,
+            rgba(4, 7, 14, 1) 0%,
+            rgba(4, 7, 14, 0) 100%
+        );
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .begin-btn {
+        z-index: 10;
+    }
+
+    .title {
+        font-family: Montserrat-Bold;
+        font-size: 36px;
+        color: #ffffff;
+        margin-bottom: 10px;
+        text-align: left;
+    }
+
+    .description {
+        font-family: Montserrat-Regular;
+        color: #ffffff;
+        margin-bottom: 20px;
+        font-family: Montserrat-Regular;
+        font-size: 14px;
+        letter-spacing: 0;
+        line-height: 22px;
+        text-align: left;
+    }
+}

@@ -1,0 +1,180 @@
+.ai-summary-card {
+    all: unset;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 16px 14px;
+    margin-bottom: 16px;
+    position: relative;
+    background-color: var(--card-background);
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: 10px;
+        padding: 1px;
+        background: linear-gradient(to right, var(--purple), var(--pink));
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+        opacity: 0.5;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 180px;
+        height: 30px;
+        background: var(--pink);
+        opacity: 0.25;
+        filter: blur(50px);
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .new-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: color-mix(in srgb, var(--pink) 15%, transparent);
+        color: var(--pink);
+        font-size: 10px;
+        font-family: Montserrat-SemiBold, sans-serif;
+        padding: 5px 10px;
+        border-radius: 4px;
+        letter-spacing: 0.4px;
+        z-index: 1;
+        text-transform: capitalize;
+    }
+
+    .next-run-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        color: #ffffff;
+        font-size: 10px;
+        font-weight: 500;
+        font-family: Montserrat-SemiBold, sans-serif;
+        padding: 5px 10px;
+        border-radius: 4px;
+        text-transform: capitalize;
+        letter-spacing: 0.4px;
+        z-index: 1;
+    }
+
+    .unchanged-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        color: #ffffff;
+        font-size: 10px;
+        font-weight: 500;
+        font-family: Montserrat-SemiBold, sans-serif;
+        padding: 5px 10px;
+        border-radius: 4px;
+        letter-spacing: 0.4px;
+        z-index: 1;
+    }
+
+    .ai-summary-header {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 15px;
+
+        .sparkle-icon {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .ai-summary-title {
+            font-size: 12px;
+            line-height: 12px;
+            font-family: Montserrat-Bold, sans-serif;
+            color: #ffffff;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    }
+
+    .ai-summary-perex {
+        margin: 0;
+        font-size: 12px;
+        line-height: 18px;
+        color: #ffffff;
+        word-wrap: break-word;
+
+        .read-more-button {
+            font-family: Montserrat-SemiBold;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            font-size: 12px;
+            line-height: 18px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: color 0.2s ease;
+            color: var(--text-primary);
+            display: block;
+            text-transform: capitalize;
+
+            img {
+                margin-left: 6px;
+            }
+
+            &:hover {
+                color: #a78bfa;
+            }
+        }
+    }
+
+    .ai-summary-empty {
+        margin: 0;
+        font-size: 12px;
+        line-height: 18px;
+        // Grey color from Figma: rgb(117, 129, 143)
+        color: var(--text-secondary);
+        word-wrap: break-word;
+        display: block;
+    }
+
+    .ai-summary-stale {
+        margin: 0;
+        font-size: 14px;
+        line-height: 18px;
+        color: var(--text-secondary);
+
+        .loading-spinner {
+            width: 12px;
+            height: 12px;
+            border: 2px solid var(--text-secondary);
+            border-top: 2px solid transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            position: absolute;
+            right: 12px;
+            top: 12px;
+        }
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

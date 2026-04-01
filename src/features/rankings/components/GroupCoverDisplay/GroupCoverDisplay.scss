@@ -1,0 +1,51 @@
+.group-cover-display {
+    flex-shrink: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 14px;
+
+    &--small {
+        width: 54px;
+        height: 54px;
+    }
+
+    &--medium {
+        width: 72px;
+        height: 72px;
+        border-radius: 16px;
+    }
+}
+
+.group-cover-display__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.group-cover-display__flag {
+    font-size: 30px;
+    line-height: 1;
+
+    .group-cover-display--medium & {
+        font-size: 40px;
+    }
+}
+
+.group-cover-display__placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-family: Montserrat-SemiBold, sans-serif;
+    color: #fff;
+    background: var(--ion-color-primary);
+
+    .group-cover-display--medium & {
+        font-size: 24px;
+    }
+}

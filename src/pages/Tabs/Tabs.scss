@@ -1,0 +1,11 @@
+.add-action-sheet {
+    --color: var(--text-secondary);
+    --button-color: var(--ion-color-primary);
+    .action-sheet-group {
+        background: var(--background-secondary) !important;
+        color: var(--text-primary) !important;
+    }
+    .action-sheet-cancel {
+        color: var(--ion-color-danger);
+    }
+}

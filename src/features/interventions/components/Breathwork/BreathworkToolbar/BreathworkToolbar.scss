@@ -1,0 +1,29 @@
+.breathwork-toolbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+
+    .toolbar-button {
+        --background: var(--background-secondary);
+        --border-color: var(--background-secondary);
+        --color: var(--text-secondary);
+        --border-radius: 50%;
+        width: 60px !important;
+        height: 60px !important;
+
+        &.disabled {
+            img {
+                opacity: 0.3;
+            }
+        }
+
+        &.pause-button {
+            --background: white;
+            --border-color: white;
+            --color: black;
+            width: 80px !important;
+            height: 80px !important;
+        }
+    }
+}

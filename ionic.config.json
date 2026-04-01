@@ -1,0 +1,7 @@
+{
+    "name": "antiAgeClub",
+    "integrations": {
+        "capacitor": {}
+    },
+    "type": "react"
+}

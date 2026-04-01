@@ -1,0 +1,77 @@
+.profile-body-status {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.profile-body-status__card {
+    padding: 12px;
+}
+
+.profile-status-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+
+    &:not(:last-child) {
+        // No border per visual fidelity rules — only add if clearly visible in Figma
+    }
+}
+
+.profile-status-row__left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-status-row__icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    opacity: 0.7;
+}
+
+.profile-status-row__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.profile-status-row__name {
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 3px;
+}
+
+.profile-status-row__status {
+    font-family: Montserrat-Medium, sans-serif;
+    font-size: 10px;
+    line-height: 10px;
+
+    &.status-label--ok {
+        color: var(--green-secondary);
+    }
+
+    &.status-label--warning {
+        color: var(--text-status-warning);
+    }
+
+    &.status-label--danger {
+        color: var(--text-status-danger);
+    }
+}
+
+.profile-status-row__value {
+    font-family: Montserrat-SemiBold, sans-serif;
+    font-size: 18px;
+    line-height: 20px;
+    color: var(--text-primary);
+    letter-spacing: 0.5px;
+    text-align: right;
+    flex-shrink: 0;
+}

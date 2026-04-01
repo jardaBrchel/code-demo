@@ -1,0 +1,41 @@
+@import "../../../theme/partials/card";
+
+.gender-options {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+
+    .option {
+        border-radius: 20px;
+        background: var(--background-secondary);
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 16px 0;
+
+        &.active {
+            background: var(--purple);
+            transition-duration: 0.4s;
+        }
+
+        img {
+            max-width: 60px;
+        }
+
+        .gender-label {
+            font-family: Montserrat-SemiBold;
+            font-size: 14px;
+            letter-spacing: 0;
+            line-height: 24px;
+            display: block;
+            margin-top: -8px;
+        }
+    }
+}
+.gender-radio-group {
+    width: 0;
+    height: 0;
+    display: none;
+}

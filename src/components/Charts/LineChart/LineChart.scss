@@ -1,0 +1,37 @@
+.line-chart.chart-wrapper {
+    display: block;
+    background: var(--background-secondary);
+    border-radius: 16px;
+    padding: 20px 10px;
+
+    .MuiChartsGrid-horizontalLine,
+    .MuiChartsGrid-verticalLine {
+        stroke: var(--light-grey);
+    }
+
+    .custom-line-chart-tooltip {
+        bottom: var(--chart-tooltip-bottom) !important;
+    }
+
+    > div > svg {
+        visibility: visible;
+        opacity: 1;
+        transition: opacity 0.7s linear;
+        animation: fadeIn 0.7s linear forwards;
+    }
+
+    @keyframes fadeIn {
+        from {
+            visibility: hidden;
+            opacity: 0;
+        }
+        to {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    .MuiChartsGrid-root {
+        min-width: 240px !important;
+    }
+}

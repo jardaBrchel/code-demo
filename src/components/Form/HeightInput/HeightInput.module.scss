@@ -1,0 +1,16 @@
+.heightInputContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.imperialInputs {
+    display: flex;
+    gap: 15px;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}

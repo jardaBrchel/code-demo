@@ -1,0 +1,41 @@
+.bio-age-modal {
+
+    ion-content {
+        --padding-start: 24px;
+        --padding-end: 24px;
+        --background: var(--background-tertiary);
+
+        h1 {
+            margin-top: 60px;
+            margin-bottom: 30px;
+        }
+
+        .close-btn {
+            position: absolute;
+            right: 24px;
+            top: 55px;
+            width: 14px;
+            height: 14px;
+            z-index: 20;
+        }
+
+        p {
+            margin-top: 30px;
+        }
+
+        .bio-age-item {
+            background: var(--background-secondary);
+            border-radius: 12px;
+            padding: 16px 14px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            img {
+                width: 26px;
+                height: 26px;
+            }
+        }
+    }
+}

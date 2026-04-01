@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="14px" viewBox="0 0 18 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Shape</title>
+    <g id="Interventions" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Interventions---list" transform="translate(-46, -270)" fill="#5DD8D0">
+            <g id="Group-2-Copy-3" transform="translate(20, 242)">
+                <g id="icon" transform="translate(10, 10)" fill-rule="nonzero">
+                    <path d="M22.8925393,31.7302927 C22.720718,31.9034111 22.486294,32 22.2427823,32 C21.9992707,32 21.7648467,31.9034111 21.5930254,31.7302927 L16.4038893,26.5316846 C15.8653702,25.99227 15.8653702,25.1175755 16.4038893,24.5791724 L17.0536462,23.9281664 C17.5923336,23.3887518 18.4645662,23.3887518 19.0030853,23.9281664 L22.2427823,27.1734194 L30.9969147,18.4045609 C31.5356021,17.8651464 32.4086761,17.8651464 32.9463538,18.4045609 L33.5961107,19.0555669 C34.1346298,19.5949815 34.1346298,20.4695074 33.5961107,21.0080792 L22.8925393,31.7302927 Z" id="Shape"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
